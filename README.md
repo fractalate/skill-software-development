@@ -8,7 +8,10 @@ A project becomes complex after a certain inflection point in its life. Before t
 
 Being an art, there is truly no one way to effectively do this! What works for one project might be useless overhead on another. What works for a project that's been around for 20 years might bury the purpose of a project that is just starting. What works for one new project might be a stumbling block for another. The important part is to make an attempt, to evaluate, and to iterate.
 
-## Reading List
+These set of skill embrace information architecture and the process outlined by Abby Covert in her book How to Make Sense of Any Mess. It is a short, broadly-applicable book on information architecture and how it can play a role in your decision making and action process.
+
+### Reading List
 
 * Covert, Abby. *[How to Make Sense of Any Mess](https://www.howtomakesenseofanymess.com/).* 2014.
-  - A short, broadly-applicable book on information architecture and how it can play a role in your decision making and action process.
+* David Thomas and Andrew Hunt. [*The Pragmatic Programmer: Your Journey to Mastery*](https://www.informit.com/store/pragmatic-programmer-your-journey-to-mastery-20th-anniversary-9780135957059). 2nd ed., 20th Anniversary Edition. Addison-Wesley Professional, 2019.
+* John Ousterhout. [*A Philosophy of Software Design*](https://web.stanford.edu/~ouster/cgi-bin/book.php). 2nd ed. Yaknyam Press, 2021.
