@@ -12,6 +12,6 @@ These set of skill embrace information architecture and the process outlined by 
 
 ### Reading List
 
-* Covert, Abby. *[How to Make Sense of Any Mess](https://www.howtomakesenseofanymess.com/).* 2014.
+* Abby Covert. *[How to Make Sense of Any Mess](https://www.howtomakesenseofanymess.com/).* 2014.
 * David Thomas and Andrew Hunt. [*The Pragmatic Programmer: Your Journey to Mastery*](https://www.informit.com/store/pragmatic-programmer-your-journey-to-mastery-20th-anniversary-9780135957059). 2nd ed., 20th Anniversary Edition. Addison-Wesley Professional, 2019.
 * John Ousterhout. [*A Philosophy of Software Design*](https://web.stanford.edu/~ouster/cgi-bin/book.php). 2nd ed. Yaknyam Press, 2021.
