@@ -15,9 +15,11 @@ Identify terms whose meanings differ across perspectives. Build the smallest sha
 
 Separate required outcomes from suggested solutions. Preserve explicit user choices and establish which choices remain open. Identify whose preference or agreement a statement represents before turning it into a shared requirement. Ask for missing information when it would change the direction; otherwise proceed with visible assumptions proportionate to their consequences.
 
+Distinguish a person's motivation or intended use, principles they have authority to set for the project, and behavior the software must support. These can inform each other without becoming identical requirements. Test whether another legitimate user could pursue a different goal with the same software. Establish from the request whether a concrete example is illustrative, deferred, or selected for work; ask only if its status remains unclear and affects the next decision. Preserve these distinctions in the chosen representation; they need not require separate documents.
+
 ## Test the Framing
 
-Make success recognizable through observable results or concrete judgments. Include constraints on achieving it and signs that would justify revisiting the framing. Check whether apparently compatible statements imply conflicting decisions.
+Make success recognizable through observable results or concrete judgments at the scope being framed. A desired social or business outcome can guide a project without becoming an acceptance condition for every supported configuration. Identify which outcomes the software can guarantee and which require evidence from its use. Include constraints on achieving it and signs that would justify revisiting the framing. Check whether apparently compatible statements imply conflicting decisions.
 
 Use a concrete situation to test the model's meaning. Where practical, ask the relevant participants to interpret it or use it to make a decision. Preserve that observation through the project's agreed evidence practices; agreement and understanding require observation. If an important assumption remains uncertain, identify a bounded way to examine it before making the commitment it affects.
 

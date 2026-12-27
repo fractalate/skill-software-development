@@ -13,6 +13,10 @@ Start with available evidence from the projects where the method was used, follo
 
 Look for patterns and competing explanations. Distinguish a project's local convention from a limitation of the reusable skill. Observational findings can motivate a candidate improvement or corroborate an idea; they do not by themselves isolate its cause. Use focused comparisons when the adoption decision requires stronger evidence. Keep data in its agreed locations and bring supported findings back to skill maintenance through the agreed process.
 
+Keep project-specific evidence and assessments within their sharing boundaries. Access for analysis does not authorize publication or identification of the source project. Preserve private traceability separately from public guidance; use synthetic cases to communicate general findings when source publication is not authorized.
+
+Inspect whether relevant guidance was absent, ambiguous, or present but ineffective at the observed decision. Existing wording does not by itself establish that no skill improvement is needed. Prefer a clearer decision criterion or a concrete check over repeating the same principle. Examine who supplied the distinctions and corrections that made the result useful; a satisfactory artifact can conceal substantial guidance from the user. Include available resource usage and recording overhead, while keeping session totals separate from unsupported per-skill attribution.
+
 A clear failure in one use can justify a proportionate correction, especially while a method is exploratory. Explain which decision the revision should improve and its possible costs. Comparative proof is not a prerequisite for every correction; distinguish adopting an instruction change from claiming demonstrated improvement. Preserve the baseline and concrete failure cases for later evaluation.
 
 ## Define the Comparison

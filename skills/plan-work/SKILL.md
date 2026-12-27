@@ -15,6 +15,8 @@ Represent the work through outcomes and dependencies. Each useful unit has a pur
 
 Distinguish dependency order from preference or calendar order. Choose boundaries that allow meaningful feedback and useful partial results. Where implementation is involved, consider thin paths through the system that can reveal integration problems early. Keep uncertain estimates qualified and grounded in available evidence.
 
+Explain why a proposed first outcome advances the user's current goal and which assumptions make it a useful foundation. Where another starting point could better serve a different priority, make that alternative discussable before narrowing to implementation details. A suggested foundation does not become a prerequisite merely because it was proposed first; a deferred example remains deferred.
+
 ## Plan for Learning
 
 Find uncertainties that could invalidate the proposed sequence, cost, or direction. Place a bounded investigation before the commitment that depends on its answer. State what the investigation must establish and how its possible results change the plan.

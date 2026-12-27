@@ -32,7 +32,15 @@ The project sets the organizational context for skill use. Orientation develops 
 
 Install selected skill directories in the location supported by your agent. For Codex, project-local skills belong under `.agents/skills/`. Copy each directory completely, including any `references/`, scripts, assets, and discovery metadata. The root documents in this repository are not required at runtime.
 
-Use a chosen revision of the collection and retain its identity through the project's existing practices. Installation supplies instructions and resources; evidence collection uses the mechanisms established with the project.
+### Installation Provenance
+
+Every installation or update records the source repository, full resolved Git commit hash, and installed skill paths in a discoverable installation record. A branch or tag alone is insufficient because its target can change. Keep the record with the installed collection or in the project's established dependency records; include its location in the installation report.
+
+Verify that the copied skill contents match the recorded revision. If installing modified working files, record the base commit, mark the installation as locally modified, and retain content fingerprints or the patch needed to identify the installed variant. When a source cannot be traced to a commit, report that limitation and preserve content fingerprints rather than inventing a revision. Updates replace the current installation identity while retaining earlier identities wherever evidence or dependency history refers to them.
+
+These requirements apply to whoever performs installation, including an agent or external installer. They do not require a particular installation tool. Installation supplies instructions and resources; evidence collection uses the mechanisms established with the project.
+
+### Continuing Work
 
 Begin with `orient-project` when project context or working norms need establishing. Its bundled [usage guide](skills/orient-project/references/using-the-skills.md) explains selection and handoffs. With established norms and sufficient intent, use `implement-change` directly for a feature. Use `design-change` first when a design decision needs discussion before implementation.
 
