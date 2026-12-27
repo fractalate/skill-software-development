@@ -11,6 +11,8 @@ Carry the intended outcome into working artifacts. Establish enough of the desig
 
 Read the applicable project guidance and inspect the relevant artifacts, callers, contracts, and checks. Identify the behavior to change, behavior to preserve, and the boundary that owns the decision. Reuse existing context, organization, and design; surface missing decisions that would materially affect the result. Use the current request and corrections to determine what remains authorized. After an interruption, inspect actual changes; a cancelled related action stays cancelled.
 
+For continuing work, start from its actionable entry and follow the relevant model sections or contracts on demand. Required project guidance still applies; reconstructing archived conversations or loading every design document is not a prerequisite to implementation.
+
 Build a compact model of the path being changed: inputs, state, decisions, effects, and the result visible to its consumers. Connect it to the broader intention. Keep the detail local unless evidence shows that a wider change is necessary.
 
 ## Implement a Coherent Result

@@ -17,6 +17,8 @@ Separate required outcomes from suggested solutions. Preserve explicit user choi
 
 Distinguish a person's motivation or intended use, principles they have authority to set for the project, and behavior the software must support. These can inform each other without becoming identical requirements. Test whether another legitimate user could pursue a different goal with the same software. Establish from the request whether a concrete example is illustrative, deferred, or selected for work; ask only if its status remains unclear and affects the next decision. Preserve these distinctions in the chosen representation; they need not require separate documents.
 
+Distinguish lasting software intent from the objective of the current work. Contributors can pursue different changes within the same software intent. A selected task's priority, sequence, and completion conditions belong with that work; genuinely lasting capability decisions can refine the software intent. A shared model describes the currently intended system, including design that precedes implementation, without becoming a task-progress narrative.
+
 ## Test the Framing
 
 Make success recognizable through observable results or concrete judgments at the scope being framed. A desired social or business outcome can guide a project without becoming an acceptance condition for every supported configuration. Identify which outcomes the software can guarantee and which require evidence from its use. Include constraints on achieving it and signs that would justify revisiting the framing. Check whether apparently compatible statements imply conflicting decisions.

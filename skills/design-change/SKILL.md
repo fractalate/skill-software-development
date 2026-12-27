@@ -17,6 +17,8 @@ Model the concepts, relationships, behavior, and rules that matter at this level
 
 Use representations that let the intended audience examine the decision. Connect broader intent to the responsibilities and contracts that realize it. Add detail where someone would otherwise need to guess; leave unrelated decisions open.
 
+Apply responsibility boundaries to the representation as well as the implementation. Keep a small overview and make independently useful detail accessible through focused sections or linked models. Give each detailed contract an authoritative home, including invariants that cross boundaries; summaries direct readers there. Split when it helps a reader work on a responsibility without loading unrelated detail, rather than at an arbitrary document length. Keep lasting models declarative and distinguish intended design from implemented behavior.
+
 Begin with established practices and explain their fit:
 
 * Place a rule or decision with a clear owner, keeping knowledge that changes together coherent.
@@ -27,9 +29,13 @@ Begin with established practices and explain their fit:
 
 For a consequential open choice, compare plausible alternatives, including a simpler approach. Explain the forces, costs, and conditions that favor the choice. Respect the project's chosen technologies and requirements.
 
+Before fixing a dependency, check which user-visible policy it would settle. For example, requiring a record to be saved before returning a result chooses durability over continued service during a write failure. Establish that tradeoff from agreed requirements or a justified assumption within the authorized scope; discuss consequential unresolved preferences. Keep tentative choices identifiable in diagrams and text. Neither blocking nor best-effort side effects are universal defaults.
+
 ## Exercise the Design
 
 Walk representative success, boundary, and failure situations through the model. Follow a plausible change to see where its consequences land. Check that contracts compose, rules have owners, and participants can interpret the model as intended.
+
+Follow failures of consequential side effects through the primary outcome. Where continued operation is required, exercise sustained slowness or unavailability as well as immediate errors: examine queues, retained identities, memory, and recovery. Moving work asynchronously does not by itself bound its resource use. Choose limits and loss or backpressure behavior that fit the agreed policy without silently adding a stronger recovery guarantee.
 
 Investigate uncertainties that could change the design with a focused prototype, simulation, or other bounded experiment. State the question and evidence sought. Distinguish disposable learning artifacts from production work. Revise the model when observations contradict it.
 
