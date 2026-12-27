@@ -13,6 +13,8 @@ Start with available evidence from the projects where the method was used, follo
 
 Look for patterns and competing explanations. Distinguish a project's local convention from a limitation of the reusable skill. Observational findings can motivate a candidate improvement or corroborate an idea; they do not by themselves isolate its cause. Use focused comparisons when the adoption decision requires stronger evidence. Keep data in its agreed locations and bring supported findings back to skill maintenance through the agreed process.
 
+A clear failure in one use can justify a proportionate correction, especially while a method is exploratory. Explain which decision the revision should improve and its possible costs. Comparative proof is not a prerequisite for every correction; distinguish adopting an instruction change from claiming demonstrated improvement. Preserve the baseline and concrete failure cases for later evaluation.
+
 ## Define the Comparison
 
 Use the comparison guidance when new trials are needed. A retrospective study can conclude with bounded findings and questions for later testing.
@@ -25,7 +27,7 @@ Preserve the baseline method and define a specific candidate change. Choose real
 
 Use isolated copies of the same starting artifacts and equivalent requests for baseline and candidate. Preserve relevant settings: model, tools, permissions, context, and limits. Give each run only the information its actual workflow would receive. Prevent solutions or earlier trial results from leaking into later runs.
 
-Observe both task outcomes and method costs. Evaluate correctness and preservation of intent alongside clarity, effort, and consequences. For modeling, examine whether the representation supports the intended decision or communication. Use criteria that can distinguish useful behavior from polished presentation.
+Observe both task outcomes and method costs. Evaluate correctness and preservation of intent alongside clarity, effort, and consequences. Include unnecessary scope changes, corrective exchanges, recording work, and approval requests among the costs. When asking whether a skill adds value, include an equivalent run without that skill as a baseline where practical. For modeling, examine whether the representation supports the intended decision or communication. Use criteria that can distinguish useful behavior from polished presentation.
 
 Repeat trials when run variability could change the conclusion and compare across relevant tasks. If independent runs or required measurements are unavailable, identify what can be checked locally and leave comparative effectiveness unmeasured. Structural validation and an author's walkthrough establish different things from behavioral trials.
 

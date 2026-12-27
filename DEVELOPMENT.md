@@ -21,11 +21,13 @@ The project's lifecycle and working practices give activities their immediate pu
 
 ## Project Orientation
 
-Orientation connects the skills to a project's context. In an existing project, it discovers relevant organization, guidance, and information locations. In a new project, it helps establish useful norms with the user. Reuse an adequate orientation and revisit it when relevant circumstances change.
+Orientation establishes mutual understanding between agents and programmers about a project's context and their collaboration. In an existing project, it discovers relevant organization, guidance, and information locations. In a new project, it helps establish useful norms with the user. Reuse an adequate orientation and revisit it when relevant circumstances change.
 
-The project determines how work is coordinated and how models, status, experiments, and evidence are kept. Skills can suggest compatible arrangements where needed. Orientation establishes enough shared understanding to proceed, with proposals distinguished from adopted choices. It requires no particular project layout, tracker, record format, or lifecycle.
+The project determines how work is coordinated and how models, status, experiments, and evidence are kept. Shared defaults and individual preferences have explicit scopes; instruction placement and data storage are separate choices. Skills can suggest compatible arrangements where needed. Orientation distinguishes understanding a practice, adopting a convention, and requesting its execution. It requires no particular project layout, tracker, record format, or lifecycle.
 
-Evidence from normal use can later support study and improvements to the skills. Its capture, retention, retrieval, and sharing follow the project's arrangements. Developing the skills in this repository and using them in another project have separate organizational contexts.
+For an orientation-only request, shared context and working agreements are a complete result. Selecting a first product version or changing project artifacts belongs to work the user also requests. Orientation within an implementation request supplies necessary context and allows that authorized work to continue.
+
+Evidence from normal use can later support study and improvements to the skills. Its detail, frequency, capture, retention, retrieval, and sharing follow the project's arrangements, including a choice of no additional collection. Developing the skills in this repository and using them in another project have separate organizational contexts.
 
 ## Abstraction and Communication
 
@@ -45,7 +47,7 @@ Choose the smallest useful scope. An explicit request for implementation with su
 
 Planning organizes effort and commitments; design determines the structure and behavior of the solution. Verification assesses a claim about a result; investigation resolves a question that affects a decision. Each skill includes the local modeling and experimentation its task needs. Use another skill when its distinct result becomes useful.
 
-A handoff carries the intention, relevant model and decisions, constraints, and evidence needed by its next consumer. Preserve uncertainties that can change the next action. Scale the representation to the task; existing artifacts or a concise explanation may be sufficient.
+A handoff carries the intention, relevant model and decisions, constraints, and evidence needed by its next consumer. Preserve uncertainties that can change the next action, the action's owner and authorization, and corrections or cancellations that affect what remains to do. Scale the representation to the task; existing artifacts or a concise explanation may be sufficient.
 
 ## Modeling and Experimentation Within Skills
 

@@ -26,7 +26,7 @@ Choose a skill by the decision or result needed, the current level of abstractio
 
 [Development flow](DEVELOPMENT.md) explains how phase and abstraction guide skill selection. [Evaluation](EVALUATION.md) provides a method and concrete tasks for examining the skills. Each directory under `skills/` contains a self-contained `SKILL.md` and discovery metadata in `agents/openai.yaml`.
 
-The project sets the organizational context for skill use. Orientation discovers existing norms and helps establish missing ones with the user. Skills offer suggestions and adapt to those choices. This repository's own layout and maintenance practices apply to developing the collection here.
+The project sets the organizational context for skill use. Orientation develops mutual understanding between agents and programmers, discovers existing norms, and helps establish missing ones with the user. Shared conventions and individual preferences can have different scopes. Skills offer suggestions and adapt to those choices. This repository's own layout and maintenance practices apply to developing the collection here.
 
 ## Using the Skills in a Project
 
@@ -35,6 +35,8 @@ Install selected skill directories in the location supported by your agent. For 
 Use a chosen revision of the collection and retain its identity through the project's existing practices. Installation supplies instructions and resources; evidence collection uses the mechanisms established with the project.
 
 Begin with `orient-project` when project context or working norms need establishing. Its bundled [usage guide](skills/orient-project/references/using-the-skills.md) explains selection and handoffs. With established norms and sufficient intent, use `implement-change` directly for a feature. Use `design-change` first when a design decision needs discussion before implementation.
+
+An orientation-only request concludes with shared context and working agreements; proposed changes remain proposals until adopted and requested for execution. A request that also includes implementation can continue within that scope. Evidence collection follows the project's chosen level, which can include no additional collection, lightweight metrics, sampled detail, or detailed capture for a bounded investigation.
 
 ## Models as Communication
 
@@ -79,7 +81,7 @@ Experimentation should improve both the software being developed and the skills 
 
 Ordinary use in other projects can provide evidence for later study and skill improvement. Collection and sharing follow the project's agreed arrangements, using available artifacts and observations. Studying that evidence can reveal questions for focused experiments without requiring everyday project work to become a process-improvement exercise.
 
-For a proposed improvement:
+Clear failures can justify proportionate instruction changes while the method is exploratory. Adoption of a correction and evidence that it improves outcomes are separate judgments. For a focused comparison of a proposed improvement:
 
 1. Describe the difficulty and the change we expect to see.
 2. Preserve the current method as a baseline and choose a task that can reveal the difference.
@@ -89,7 +91,7 @@ For a proposed improvement:
 
 For modeling, useful evidence includes whether a representation communicates its intended meaning, supports a decision, exposes an overlooked assumption, or helps carry a change correctly into code. The effort of creating and maintaining it also matters.
 
-Evidence from one task is a starting point. Before treating a change as a better default, try it across relevant tasks and repeat comparisons when variability could affect the conclusion. Keep the effort proportionate to the uncertainty and consequences of the decision.
+Evidence from one task can support a specific correction. Claims that a method reliably improves outcomes need comparisons across relevant tasks and repetition when variability could affect the conclusion. Keep the effort proportionate to the uncertainty and consequences of the decision.
 
 ## Reading List
 

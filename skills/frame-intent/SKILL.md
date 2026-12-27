@@ -5,7 +5,7 @@ description: "Clarify the intended outcome, shared meaning, scope, and decision 
 
 # Frame Intent
 
-Establish an intention that can guide decisions and be understood from the relevant perspectives. Work at the abstraction level of the decision; preserve details that materially constrain it.
+Establish an intention that can guide decisions and be understood from the relevant perspectives. Identify the subject the user wants framed and the decision it should support. Work at that abstraction level; preserve details that materially constrain it. A broader discussion of purpose does not itself request a new product commitment.
 
 ## Establish Meaning
 
@@ -13,7 +13,7 @@ Read the request and relevant existing artifacts before asking questions. Identi
 
 Identify terms whose meanings differ across perspectives. Build the smallest shared model that exposes those differences: concepts and relationships, an explanation of the situation, or a representation suited to the intended communication. Make clear what it includes, leaves out, and assumes. Connect the intention to its broader purpose and to consequences that more detailed work must preserve.
 
-Separate required outcomes from suggested solutions. Preserve explicit user choices and establish which choices remain open. Ask for missing information when it would change the direction; otherwise proceed with visible assumptions proportionate to their consequences.
+Separate required outcomes from suggested solutions. Preserve explicit user choices and establish which choices remain open. Identify whose preference or agreement a statement represents before turning it into a shared requirement. Ask for missing information when it would change the direction; otherwise proceed with visible assumptions proportionate to their consequences.
 
 ## Test the Framing
 

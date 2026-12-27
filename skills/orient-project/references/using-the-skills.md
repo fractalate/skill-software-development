@@ -24,10 +24,14 @@ A model communicates the concepts and relationships needed for a decision. It ca
 
 Planning organizes effort; design determines how the solution works. Verification examines a claim about a result; investigation resolves an open question. A local design decision or check can be part of implementation without requiring a separate skill invocation.
 
-With established norms and sufficient intent, a feature request can begin with `implement-change`. For a design decision that needs discussion first, use `design-change` and stop at the reviewable design. Proceed to implementation when that decision is made. Revisit orientation when relevant project context is missing or changes.
+With established norms and sufficient intent, a feature request can begin with `implement-change`. For a design decision that needs discussion first, use `design-change` and stop at the reviewable design. Proceed to implementation when it is within the user's authorized scope. An accepted design resolves a choice; it does not by itself request implementation. Revisit orientation when relevant project context is missing or changes.
+
+An orientation-only request establishes mutual project context and working agreements. It can conclude without choosing features or editing files. When the request includes a change, use orientation only as needed to support that change. Choose skills within the task's scope; the availability of another skill does not create a new assignment.
 
 ## Carrying Understanding Forward
 
-A useful handoff preserves intent, relevant models and decisions, constraints, evidence, and consequential uncertainty. Fit it to the project's existing communication and recording mechanisms. Proposed choices remain distinct from adopted ones.
+A useful handoff preserves intent, relevant models and decisions, constraints, evidence, and consequential uncertainty. Include who owns the next action and whether it is requested, proposed, or awaiting review when that distinction affects what happens next. Fit the handoff to existing communication and recording mechanisms; a conversation may suffice. Preserve personal preferences separately from shared conventions and distinguish proposed choices from adopted ones.
 
-Use the agreed capture arrangements during ordinary work. Connect observations to the skill name and known version or content fingerprint, relevant artifacts, and actual results. Preserve unsuccessful or interrupted outcomes where possible and identify gaps in capture. Later study can examine this evidence without turning each task into a method comparison.
+Carry forward the current request and corrections. A cancelled action is no longer pending; later related work does not revive it. After an interruption, inspect what actually changed before continuing the remaining authorized work.
+
+Use the agreed capture arrangements during ordinary work, including a choice of no additional collection. When collecting, connect observations to the skill name and known version or content fingerprint, relevant artifacts, and actual results. Preserve unsuccessful or interrupted outcomes where possible and identify gaps in capture. Later study can examine this evidence without turning each task into a method comparison.
