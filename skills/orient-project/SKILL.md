@@ -29,4 +29,6 @@ Agree how status is updated, how evidence remains identifiable, and how it can l
 
 ## Deliver
 
+When choosing or combining the installed skills, read [Using the Skills](references/using-the-skills.md). The guide explains selection by the result needed and level of abstraction. Use an adequate existing orientation directly; orientation is not a required prelude to every task.
+
 Provide a concise orientation: the context that matters, applicable norms and information locations, adopted choices, and remaining proposals or gaps. Preserve it through an agreed mechanism when useful. Continue the requested work where gaps do not block it. Setting norms does not settle the project's design or authorize unrelated reorganization.

@@ -24,6 +24,8 @@ Retain a concise record of the question, versions, task identifiers, relevant co
 
 ## Task Cases
 
+For portability checks, copy only the skill directories into a separate project and validate them there. Check local references with this repository's root documents absent. Repeat the reference check for each skill installed individually. Supporting usage guidance must travel inside the skill that needs it.
+
 For a selection trial, give the agent only the request and relevant artifacts. Evaluate the selected work and its result; a justified combination of skills can satisfy a case.
 
 | Case | Request | Evidence to examine |

@@ -28,6 +28,14 @@ Choose a skill by the decision or result needed, the current level of abstractio
 
 The project sets the organizational context for skill use. Orientation discovers existing norms and helps establish missing ones with the user. Skills offer suggestions and adapt to those choices. This repository's own layout and maintenance practices apply to developing the collection here.
 
+## Using the Skills in a Project
+
+Install selected skill directories in the location supported by your agent. For Codex, project-local skills belong under `.agents/skills/`. Copy each directory completely, including any `references/`, scripts, assets, and discovery metadata. The root documents in this repository are not required at runtime.
+
+Use a chosen revision of the collection and retain its identity through the project's existing practices. Installation supplies instructions and resources; evidence collection uses the mechanisms established with the project.
+
+Begin with `orient-project` when project context or working norms need establishing. Its bundled [usage guide](skills/orient-project/references/using-the-skills.md) explains selection and handoffs. With established norms and sufficient intent, use `implement-change` directly for a feature. Use `design-change` first when a design decision needs discussion before implementation.
+
 ## Models as Communication
 
 A model is a purposeful representation of some aspect of a problem or solution. It selects the concepts, relationships, rules, and details needed to communicate an understanding. Its usefulness depends on what it needs to communicate and how it will be used.

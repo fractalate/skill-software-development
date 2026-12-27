@@ -26,3 +26,5 @@ Observe the result, update the explanatory model, and choose the next probe from
 Separate an observed correlation, a supported mechanism, and an unresolved possibility. State how the findings affect the original decision. If a remedy is requested, verify it against the preserved reproduction and relevant surrounding behavior. When an urgent mitigation is needed, distinguish its operational effect from evidence of the underlying cause.
 
 Deliver the answer, supporting observations, remaining uncertainty, and the recommended action. Preserve useful reproductions and observations through the project's agreed practices, suggesting missing arrangements with the user. Fit updates to its existing organization and retention needs. Stop when further investigation would not materially change the requested decision or when a defined limit is reached.
+
+Where agreed capture is available, connect this skill's name and known version or content fingerprint to the question, examined artifacts, observations, and conclusion. Preserve inconclusive or interrupted investigations so later analysis can distinguish them from supported answers.

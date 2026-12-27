@@ -36,3 +36,5 @@ Investigate uncertainties that could change the design with a focused prototype,
 ## Deliver
 
 Provide the design, rationale for significant choices, behavior or contracts needed by the next consumer, and a verification approach. Use representations and information locations suited to the project; propose missing conventions with the user. Preserve relevant observations through the project's evidence practices. State unresolved assumptions and what would justify revisiting them. Stop at sufficient precision for the requested decision; implementation discoveries can prompt further refinement.
+
+Where agreed capture is available, connect this skill's name and known version or content fingerprint to the design and actual review or experiment results. Keep proposed behavior distinguishable from observations of an implementation.

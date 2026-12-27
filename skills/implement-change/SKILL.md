@@ -28,3 +28,5 @@ Use the project's checks and targeted observations to verify the intended behavi
 Run the checks you report and distinguish observed results from expectations. Examine the final change for unintended effects and unnecessary complexity. Update relevant documentation where maintained by the project. Follow its practices for implementation scaffolding, status, and evidence retention; propose missing conventions with the user instead of creating a default documentation or logging structure.
 
 Deliver the working artifacts, explain material design changes, summarize verification and its limits, and identify any unresolved blockers. Complete the authorized implementation scope without treating separate deployment or publication as implied.
+
+Where agreed capture is available, connect this skill's name and known version or content fingerprint, the identifiable change, and actual check results. Preserve failed or interrupted work and unknown outcomes as such, using the project's existing mechanisms.

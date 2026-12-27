@@ -1,0 +1,33 @@
+# Using the Skills
+
+Choose among the installed skills according to the result needed, the decision's level of abstraction, and the project's established norms. Each skill contains its own modeling and experimentation guidance. Tasks can revisit or combine kinds of work as understanding changes.
+
+## Choosing Work
+
+| Skill | Useful when the next result needed is |
+| --- | --- |
+| `orient-project` | Shared project context and suitable working norms |
+| `frame-intent` | Clear intent, meaning, scope, or success criteria |
+| `plan-work` | Feasible commitments, dependencies, and a sequence of outcomes |
+| `design-change` | Chosen structure, behavior, responsibilities, or contracts |
+| `implement-change` | Working artifacts that realize the requested change |
+| `verify-outcome` | Evidence about correctness, usefulness, or readiness |
+| `investigate-question` | An answer to uncertainty or unexplained behavior |
+| `release-change` | A prepared result carried into its intended use |
+| `improve-method` | Findings about a method and supported changes to it |
+
+The table describes available capabilities rather than a required sequence. A skill can operate independently of the others.
+
+## Working at the Useful Level
+
+A model communicates the concepts and relationships needed for a decision. It can connect details to broader intent, refine concepts toward implementation, or establish meaning between perspectives. Preserve those connections while choosing the precision the immediate work requires.
+
+Planning organizes effort; design determines how the solution works. Verification examines a claim about a result; investigation resolves an open question. A local design decision or check can be part of implementation without requiring a separate skill invocation.
+
+With established norms and sufficient intent, a feature request can begin with `implement-change`. For a design decision that needs discussion first, use `design-change` and stop at the reviewable design. Proceed to implementation when that decision is made. Revisit orientation when relevant project context is missing or changes.
+
+## Carrying Understanding Forward
+
+A useful handoff preserves intent, relevant models and decisions, constraints, evidence, and consequential uncertainty. Fit it to the project's existing communication and recording mechanisms. Proposed choices remain distinct from adopted ones.
+
+Use the agreed capture arrangements during ordinary work. Connect observations to the skill name and known version or content fingerprint, relevant artifacts, and actual results. Preserve unsuccessful or interrupted outcomes where possible and identify gaps in capture. Later study can examine this evidence without turning each task into a method comparison.

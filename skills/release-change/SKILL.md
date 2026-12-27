@@ -28,3 +28,5 @@ Carry out the authorized action using the established workflow. Verify which art
 Use the predetermined observations to continue, stop, or recover. Distinguish an operation accepted by a tool from a change available to its consumers, and distinguish availability from evidence of the intended outcome.
 
 Deliver the artifact and destination, actual transition status, verification evidence, recovery actions taken, and remaining observations or responsibilities. Use the project's agreed status and evidence mechanisms, preserving useful operational results where available. Suggest missing arrangements with the user. A handoff should leave its recipient able to use or operate the result with the necessary context.
+
+Where agreed capture is available, connect this skill's name and known version or content fingerprint to the released artifact and observed transition. Preserve failed or partial transitions and later operational feedback without relabeling them as successful releases.
