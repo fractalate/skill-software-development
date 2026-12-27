@@ -1,14 +1,63 @@
 # Skills for Software Development
 
-This is a collection of agent skills for engaging with the software development lifecycle at any level. The intention of the collection is to help turn informal project discussion into concrete deliverable results efficiently. They are designed to be self-improving in terms of effectiveness and cost to utilize.
+This collection of agent skills is for making software and its underlying problems easier to think about. It emphasizes useful models, established practices, and deliberate experimentation to improve the skills.
 
-## Philosophy
+The aim is to carry an intention from discussion into working software while preserving the meaning behind decisions.
 
-A project becomes complex after a certain inflection point in its life. Before that point, a project's implementation is narrow, focusing on solving the problems that are central to its purpose. However, as the solution grows and becomes applicable in more situations (more users, more supported systems, higher throughput, more connectivity, etc.), the implementation must broaden, sometimes to the point that the majority of its considerations are no longer the narrow purpose it strived to solve in the first place. This applies to a project--and many other kinds of things--as a whole, but it also applies to its parts. The art of developing a project effectively is thoughtfully modeling it as parts that are narrow and focused while assembling them lucidly into a whole.
+We are currently defining the foundation of the collection; the skill boundaries and workflows are still open. See [current work](WORK.md).
 
-Being an art, there is truly no one way to effectively do this! What works for one project might be useless overhead on another. What works for a project that's been around for 20 years might bury the purpose of a project that is just starting. What works for one new project might be a stumbling block for another. The important part is to make an attempt, to evaluate, and to iterate.
+## Models as Communication
 
-These set of skill embrace information architecture and the process outlined by Abby Covert in her book How to Make Sense of Any Mess. It is a short, broadly-applicable book on information architecture and how it can play a role in your decision making and action process.
+A model is a purposeful representation of some aspect of a problem or solution. It selects the concepts, relationships, rules, and details needed to communicate an understanding. Its usefulness depends on what it needs to communicate and how it will be used.
+
+Models can communicate in several directions:
+
+* Up the conceptual hierarchy, connecting particular behaviors and implementation discoveries to broader purposes and constraints.
+* Down toward code, giving concepts and decisions increasingly precise forms through rules, types, interfaces, tests, and implementations.
+* Laterally across domains, providing common ground between different vocabularies, concerns, and ways of understanding a problem.
+
+These directions inform each other. Implementation can expose an incomplete concept; another domain's perspective can reveal a missing constraint. Developing a model includes bringing those discoveries back into the understanding it represents.
+
+Different purposes may call for different representations: a short explanation, a diagram, a vocabulary, a state machine, or executable code. Each should make its scope and assumptions clear. Connections between representations should let us follow a decision from its purpose to its consequences.
+
+A useful model helps us ask better questions, expose disagreements, explain behavior, and reason about changes. It should remain useful between conversations and as implementation develops. The amount of detail should serve that purpose.
+
+## A Foundation for Modeling
+
+A strong modeler needs a repertoire of established practices and the judgment to apply them. Context affects which practices fit, but we can begin with defensible defaults and explain the reasons for them.
+
+The modeling baseline uses these practices:
+
+* Use consistent domain language and clarify terms whose meanings differ across contexts.
+* Make important states, transitions, constraints, and rules explicit.
+* Establish clear responsibilities and boundaries so we can locate decisions and understand their effects.
+* Encapsulate implementation details behind interfaces that communicate what a part does and what its use requires.
+* Separate core decisions from external effects where doing so makes behavior easier to understand and verify.
+* Use concrete examples and appropriate checks to connect intended behavior to implemented behavior.
+
+Each practice should come with its rationale, conditions of use, costs, and reasons to reconsider it. More specific patterns and architectures should follow from the problem, its constraints, and the intended communication. The modeler should be able to explain that choice.
+
+## Working Method
+
+The collection draws on Abby Covert's *How to Make Sense of Any Mess*: identify the mess, state the intent, face reality, choose a direction, measure the distance, play with structure, and prepare to adjust.
+
+Applied here, that means making the confusion visible, deciding what improvement would mean, examining existing conditions, and choosing models and actions that support the intention. We establish a baseline, try useful alternatives, and revisit our understanding as evidence accumulates. We can return to these activities whenever new information calls for it.
+
+## Improving Through Experiments
+
+Experimentation should improve both the software being developed and the skills used to develop it. These are separate questions: a successful implementation provides evidence about that result; evaluating a skill requires examining how the method contributed.
+
+For a proposed improvement:
+
+1. Describe the difficulty and the change we expect to see.
+2. Preserve the current method as a baseline and choose a task that can reveal the difference.
+3. Change a specific part of the method and compare results under comparable starting conditions.
+4. Examine correctness, clarity, effort, and unintended consequences. Use observations and feedback alongside measurements where appropriate.
+5. Record what happened, the limits of the evidence, and whether to retain, revise, or reject the change.
+
+For modeling, useful evidence includes whether a representation communicates its intended meaning, supports a decision, exposes an overlooked assumption, or helps carry a change correctly into code. The effort of creating and maintaining it also matters.
+
+Evidence from one task is a starting point. Before treating a change as a better default, try it across relevant tasks and repeat comparisons when variability could affect the conclusion. Keep the effort proportionate to the uncertainty and consequences of the decision.
 
 ## Reading List
 
