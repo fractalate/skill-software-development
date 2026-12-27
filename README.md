@@ -10,15 +10,6 @@ Being an art, there is truly no one way to effectively do this! What works for o
 
 These set of skill embrace information architecture and the process outlined by Abby Covert in her book How to Make Sense of Any Mess. It is a short, broadly-applicable book on information architecture and how it can play a role in your decision making and action process.
 
-### Guiding Concepts
-
-* Classification
-* Encapsulation
-* Boundaries
-* Modeling
-* Simplicity
-* Consistency
-
 ## Reading List
 
 * Abby Covert. *[How to Make Sense of Any Mess](https://www.howtomakesenseofanymess.com/).* 2014.
