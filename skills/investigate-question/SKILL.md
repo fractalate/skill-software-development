@@ -1,0 +1,28 @@
+---
+name: investigate-question
+description: "Resolve a consequential uncertainty through evidence and focused experiments. Use for unexplained behavior, defect diagnosis, feasibility questions, or comparisons whose answer can change a development decision."
+---
+
+# Investigate Question
+
+Answer a question well enough to support the decision it affects. Choose the scope and abstraction level from that decision, and bound the investigation by the value of further information.
+
+## Frame the Question
+
+Identify the observation or uncertainty, the intended behavior, and the next decision. Gather existing evidence before proposing causes. Distinguish facts from reports, interpretations, and assumptions.
+
+Build a minimal explanatory model of the relevant concepts, state, dependencies, and causal paths. For unexpected behavior, capture a reproduction, starting conditions, and expected versus observed results. If reproduction is unavailable, state what is known and what evidence is still needed.
+
+## Discriminate Between Explanations
+
+List plausible explanations or alternatives that would lead to different actions. For each important one, identify an observation that could support or contradict it. Prefer a probe that distinguishes competing explanations over one that merely produces more data.
+
+Preserve a baseline and control relevant starting conditions. Change one meaningful factor when that isolates the question; explain confounding factors when it cannot. Use bounded, reversible experiments where possible and define when to stop, expand the scope, or seek missing access.
+
+Observe the result, update the explanatory model, and choose the next probe from the remaining uncertainty. Track evidence needed for the decision without accumulating a transcript of every action. A failure to reproduce limits the conclusion; it does not establish that the reported behavior is impossible.
+
+## Connect Findings to Action
+
+Separate an observed correlation, a supported mechanism, and an unresolved possibility. State how the findings affect the original decision. If a remedy is requested, verify it against the preserved reproduction and relevant surrounding behavior. When an urgent mitigation is needed, distinguish its operational effect from evidence of the underlying cause.
+
+Deliver the answer, supporting observations, remaining uncertainty, and the recommended action. Preserve a useful reproduction or focused evidence record when needed for future work. Update durable explanations when findings change their meaning. Stop when further investigation would not materially change the requested decision or when a defined limit is reached.

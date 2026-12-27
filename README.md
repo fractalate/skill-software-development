@@ -4,7 +4,24 @@ This collection of agent skills is for making software and its underlying proble
 
 The aim is to carry an intention from discussion into working software while preserving the meaning behind decisions.
 
-We are currently defining the foundation of the collection; the skill boundaries and workflows are still open. See [current work](WORK.md).
+The skills apply across levels of abstraction, with their use guided by intent and context.
+
+## Skills
+
+Choose a skill by the decision or result needed, the current level of abstraction, and the evidence available. Each skill can be used independently; a task can also move between skills as understanding develops.
+
+| Skill | When to apply it | Result |
+| --- | --- | --- |
+| [Frame intent](skills/frame-intent/SKILL.md) | When direction, meaning, or agreement is unclear, including when existing goals change | An intention, shared model, constraints, and recognizable success criteria |
+| [Plan work](skills/plan-work/SKILL.md) | When choosing scope, sequencing effort, or revising commitments | Achievable outcomes connected by dependencies and evidence checkpoints |
+| [Design a change](skills/design-change/SKILL.md) | When structure, behavior, or contracts need to be chosen or refined | A model and rationale precise enough for the next decision or implementation |
+| [Implement a change](skills/implement-change/SKILL.md) | When a requested result requires creating or changing working artifacts | A coherent implementation with relevant verification |
+| [Verify an outcome](skills/verify-outcome/SKILL.md) | When deciding whether a result meets requirements and serves its purpose | Evidence, findings, and a bounded judgment |
+| [Investigate a question](skills/investigate-question/SKILL.md) | When uncertainty or unexplained behavior blocks a decision | A supported answer, remaining uncertainty, and an actionable conclusion |
+| [Release a change](skills/release-change/SKILL.md) | When carrying a prepared result into use | A verified transition or a prepared action ready for required authorization |
+| [Improve a method](skills/improve-method/SKILL.md) | When deciding whether to adopt a change to a practice or skill | A comparison with evidence and an adoption decision |
+
+[Development flow](DEVELOPMENT.md) explains how phase and abstraction guide skill selection. [Evaluation](EVALUATION.md) provides a method and concrete tasks for examining the skills. Each directory under `skills/` contains a self-contained `SKILL.md` and discovery metadata in `agents/openai.yaml`.
 
 ## Models as Communication
 

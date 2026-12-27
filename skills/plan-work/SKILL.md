@@ -1,0 +1,28 @@
+---
+name: plan-work
+description: "Organize work into achievable outcomes, dependencies, and evidence checkpoints. Use when effort must be scoped or sequenced, commitments need justification, or changing constraints require a revised plan."
+---
+
+# Plan Work
+
+Produce a plan that connects intended outcomes to feasible commitments and learning. Choose the level of detail needed for the next decisions, and retain relevant constraints from the surrounding work.
+
+## Model the Work
+
+Establish the outcome, existing state, available resources, constraints, and decisions already made. Reuse an adequate statement of intent. Surface gaps that would make sequencing or commitment unreliable.
+
+Represent the work through outcomes and dependencies. Each useful unit has a purpose, prerequisites, a recognizable result, and evidence that it is complete. Group work where it shares a decision or produces a coherent result. Expose dependencies on access, other people, external systems, and unresolved questions.
+
+Distinguish dependency order from preference or calendar order. Choose boundaries that allow meaningful feedback and useful partial results. Where implementation is involved, consider thin paths through the system that can reveal integration problems early. Keep uncertain estimates qualified and grounded in available evidence.
+
+## Plan for Learning
+
+Find uncertainties that could invalidate the proposed sequence, cost, or direction. Place a bounded investigation before the commitment that depends on its answer. State what the investigation must establish and how its possible results change the plan.
+
+Set checkpoints around decisions and evidence. Include conditions for continuing, changing direction, reducing scope, or stopping. Account for integration, verification, and transition into use where they affect feasibility. A plan can revisit work and contain concurrent activities; adapt its shape to the project.
+
+Check the plan against dependencies, resource limits, and a plausible adverse result. Confirm that the first unit can actually start and that its completion advances the intention. Seek confirmation of commitments involving others rather than inventing their availability or agreement.
+
+## Deliver
+
+Present the sequence or dependency model, the next actionable unit, significant assumptions, and evidence needed at decision points. Explain tradeoffs that affect the requested commitment. Use the existing planning format and maintain current state rather than accumulating narrative updates. Stop at the planning scope requested; implementation can proceed when it is also authorized.
