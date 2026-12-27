@@ -1,5 +1,7 @@
 # Repository Guidance
 
+This guidance governs maintenance of this collection. Projects using the skills establish their own organization and working norms.
+
 ## Writing
 
 Write project documentation declaratively: describe its subject, purpose, and operation. Keep conversational history, revision narratives, and temporary status out of durable documents. The README may contain one brief work-in-progress note linking to `WORK.md`. Preserve the reading list unless the user requests changes.

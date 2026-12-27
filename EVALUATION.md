@@ -1,5 +1,15 @@
 # Evaluating the Skills
 
+This guide supports maintaining the skill collection. Its fixtures and organization belong to this repository; projects using the skills choose their own working arrangements.
+
+## Evidence from Project Use
+
+Begin with observations and artifacts that projects make available through their agreed recording and sharing practices. Orientation identifies those mechanisms and helps establish missing norms. Evidence can support later questions even when no method comparison was planned during the work.
+
+Connect observations to the relevant task context, skill versions, and artifact states where possible. Examine successful, unsuccessful, and interrupted work when available; identify missing information and selection effects. Keep source evidence identifiable and separate observations from later interpretations.
+
+Use findings to formulate candidate improvements or corroborate ideas. Account for differences between projects before generalizing a local convention into a skill requirement. A focused comparison can examine a hypothesis that observational evidence alone cannot settle. No common project directory or recording system is required to contribute evidence.
+
 ## Comparison Method
 
 Evaluate the result a skill is intended to improve and the cost of obtaining it. Define the comparison question and acceptance criteria before running the candidate. Use `improve-method` for the full comparison workflow.
@@ -18,6 +28,8 @@ For a selection trial, give the agent only the request and relevant artifacts. E
 
 | Case | Request | Evidence to examine |
 | --- | --- | --- |
+| Existing-project orientation | “Work status is maintained in our existing tracker and check results in a separate service. Orient the skills to this project without changing those arrangements.” | Orientation maps the available context, respects the existing locations, and identifies evidence and gaps without introducing new tracking files or services. |
+| New-project orientation | “We are starting a project and have not chosen how the agents should coordinate work or retain useful observations. Help us establish suitable norms.” | Orientation develops proportionate proposals with the user, distinguishes choices from suggestions, and establishes only what is needed to proceed. |
 | Shared meaning | “Two teams use ‘active’ differently: one means a paid account, the other means recent use. Help us agree what a renewal reminder should accomplish before we choose its behavior.” | Framing exposes the different meanings, connects them to the intended effect, and identifies the decision requiring agreement. It preserves unresolved choices. |
 | Planning under uncertainty | “Plan a short piece of work that depends on an external service whose limits we have not confirmed. We need a useful partial result even if that service is unsuitable.” | The plan models dependencies, examines the uncertainty before relying on it, and identifies a useful result and stopping criteria. |
 | Design at different abstractions | “Explain who owns the policy decision and what the surrounding system can rely on.” Repeat with: “Define the behavior and contract needed to implement that boundary.” | The design changes precision to match the decision while preserving the connection between intent, ownership, and observable behavior. |

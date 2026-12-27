@@ -19,8 +19,8 @@ Separate required outcomes from suggested solutions. Preserve explicit user choi
 
 Make success recognizable through observable results or concrete judgments. Include constraints on achieving it and signs that would justify revisiting the framing. Check whether apparently compatible statements imply conflicting decisions.
 
-Use a concrete situation to test the model's meaning. Where practical, ask the relevant participants to interpret it or use it to make a decision. Record the interpretation as evidence; agreement and understanding require observation. If an important assumption remains uncertain, identify a bounded way to examine it before making the commitment it affects.
+Use a concrete situation to test the model's meaning. Where practical, ask the relevant participants to interpret it or use it to make a decision. Preserve that observation through the project's agreed evidence practices; agreement and understanding require observation. If an important assumption remains uncertain, identify a bounded way to examine it before making the commitment it affects.
 
 ## Deliver
 
-Provide a concise statement of intent, the useful model, scope and constraints, success criteria, and unresolved questions that affect the next decision. Fit the representation to the requested deliverable; a brief task may need only a few sentences. Distinguish a framing ready for discussion from an intention whose agreement has been confirmed. Stop when the requested decision is supported.
+Provide a concise statement of intent, the useful model, scope and constraints, success criteria, and unresolved questions that affect the next decision. Fit the representation and its placement to the project and requested deliverable; a brief task may need only a few sentences. Where conventions are missing, suggest an appropriate approach with the user. Distinguish a framing ready for discussion from an intention whose agreement has been confirmed. Stop when the requested decision is supported.

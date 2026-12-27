@@ -17,7 +17,15 @@ The arrows describe relationships that remain active as work progresses. A proje
 
 A commitment allocates effort or makes a choice harder to reverse. Before a consequential commitment, examine the assumptions it depends on and the evidence needed to support it. New evidence can change the model, the plan, or the intention itself.
 
-A project lifecycle organizes this work into phases according to its context. A phase gives activities their immediate purpose and emphasis. Activities recur and can proceed concurrently; their sequence depends on dependencies, uncertainty, and the cost of proceeding. Development continues as outcomes are observed in use and new needs emerge.
+The project's lifecycle and working practices give activities their immediate purpose and emphasis. Activities can recur or proceed concurrently; their sequence depends on the project's dependencies, uncertainty, and constraints. Development continues as outcomes are observed in use and new needs emerge.
+
+## Project Orientation
+
+Orientation connects the skills to a project's context. In an existing project, it discovers relevant organization, guidance, and information locations. In a new project, it helps establish useful norms with the user. Reuse an adequate orientation and revisit it when relevant circumstances change.
+
+The project determines how work is coordinated and how models, status, experiments, and evidence are kept. Skills can suggest compatible arrangements where needed. Orientation establishes enough shared understanding to proceed, with proposals distinguished from adopted choices. It requires no particular project layout, tracker, record format, or lifecycle.
+
+Evidence from normal use can later support study and improvements to the skills. Its capture, retention, retrieval, and sharing follow the project's arrangements. Developing the skills in this repository and using them in another project have separate organizational contexts.
 
 ## Abstraction and Communication
 

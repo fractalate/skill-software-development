@@ -9,7 +9,7 @@ Carry the intended outcome into working artifacts. Establish enough of the desig
 
 ## Locate the Change
 
-Read the applicable repository guidance and inspect the relevant artifacts, callers, contracts, and checks. Identify the behavior to change, behavior to preserve, and the boundary that owns the decision. Reuse existing context and design; surface missing decisions that would materially affect the result.
+Read the applicable project guidance and inspect the relevant artifacts, callers, contracts, and checks. Identify the behavior to change, behavior to preserve, and the boundary that owns the decision. Reuse existing context, organization, and design; surface missing decisions that would materially affect the result.
 
 Build a compact model of the path being changed: inputs, state, decisions, effects, and the result visible to its consumers. Connect it to the broader intention. Keep the detail local unless evidence shows that a wider change is necessary.
 
@@ -25,6 +25,6 @@ When implementation contradicts the design, examine whether the model, chosen st
 
 Use the project's checks and targeted observations to verify the intended behavior and significant regressions. Where a defect is involved, preserve a reproduction and demonstrate the changed result when practical. Add or update checks when they provide meaningful protection; choose verification effort according to the change's consequences.
 
-Run the checks you report and distinguish observed results from expectations. Examine the final change for unintended effects and unnecessary complexity. Keep durable documentation consistent with the result and remove temporary scaffolding that no longer serves the work.
+Run the checks you report and distinguish observed results from expectations. Examine the final change for unintended effects and unnecessary complexity. Update relevant documentation where maintained by the project. Follow its practices for implementation scaffolding, status, and evidence retention; propose missing conventions with the user instead of creating a default documentation or logging structure.
 
 Deliver the working artifacts, explain material design changes, summarize verification and its limits, and identify any unresolved blockers. Complete the authorized implementation scope without treating separate deployment or publication as implied.

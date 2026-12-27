@@ -1,13 +1,21 @@
 ---
 name: improve-method
-description: "Evaluate and improve a development method or agent skill through controlled comparisons. Use when revising instructions or practices and deciding whether the change improves outcomes enough to adopt."
+description: "Analyze evidence from normal use and focused comparisons to improve a development method or agent skill. Use when studying recurring outcomes, revising instructions or practices, or deciding whether a change deserves adoption."
 ---
 
 # Improve Method
 
 Determine whether a change to a method deserves adoption, revision, or rejection. Evaluate its contribution to the work separately from the success of any one resulting artifact.
 
+## Learn from Use
+
+Start with available evidence from the projects where the method was used, following their access and sharing arrangements. Identify the work context, skill versions, artifacts, observations, and later feedback that can be connected reliably. Include unsuccessful or interrupted work when available and identify gaps in capture.
+
+Look for patterns and competing explanations. Distinguish a project's local convention from a limitation of the reusable skill. Observational findings can motivate a candidate improvement or corroborate an idea; they do not by themselves isolate its cause. Use focused comparisons when the adoption decision requires stronger evidence. Keep data in its agreed locations and bring supported findings back to skill maintenance through the agreed process.
+
 ## Define the Comparison
+
+Use the comparison guidance when new trials are needed. A retrospective study can conclude with bounded findings and questions for later testing.
 
 Identify the recurring difficulty, relevant task population, and intended improvement. Model how the changed instruction or practice is expected to affect decisions and outcomes. State what would contradict that explanation.
 
@@ -25,6 +33,6 @@ Repeat trials when run variability could change the conclusion and compare acros
 
 Inspect failures and tradeoffs by task; an aggregate improvement can hide a harmful regression. Attribute effects cautiously when several factors changed together. State the contexts supported by the evidence and the ones still uncertain.
 
-Record the comparison question, baseline and candidate versions, task identifiers, relevant conditions, observations, and adoption decision. Retain only evidence needed to inspect or repeat that decision; avoid accumulating session narratives. Keep useful artifacts linked rather than copied into summaries.
+Record the study question, method versions, relevant work and conditions, observations, and adoption decision through the agreed project or skill-maintenance mechanisms. Use references that remain meaningful over time and follow the source projects' retention arrangements. Preserve useful raw observations where available, including those that may support later questions. Avoid generating a second narrative when existing artifacts supply the evidence. Propose missing recording arrangements with the user.
 
 Adopt a narrowly supported change, revise the candidate, reject it, or gather more evidence. Update affected instructions and rerun relevant comparisons when the behavior changes. Stop when the evidence supports the requested decision or the agreed investigation limit is reached. Never report hypothetical trials as observed results.

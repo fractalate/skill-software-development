@@ -27,4 +27,4 @@ For a proposed improvement, establish the previous result and compare under comp
 
 Report the claim, observations, important failures, and limits on what the evidence establishes. Separate checks actually executed from checks only proposed. Identify whether remaining uncertainty blocks the intended use or can be observed later.
 
-Provide actionable findings tied to behavior and consequences. Stay within the requested review or verification scope; perform fixes when they are also authorized. Preserve relevant evidence so that a subsequent investigation or change can begin from the observed result.
+Provide actionable findings tied to behavior and consequences through the project's agreed communication mechanism. Stay within the requested review or verification scope; perform fixes when they are also authorized. Preserve relevant evidence using the project's available reporting and retention practices so later work can examine the observed result. Suggest missing arrangements with the user; an assessment does not require a new report file or evidence store.

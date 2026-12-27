@@ -25,4 +25,4 @@ Check the plan against dependencies, resource limits, and a plausible adverse re
 
 ## Deliver
 
-Present the sequence or dependency model, the next actionable unit, significant assumptions, and evidence needed at decision points. Explain tradeoffs that affect the requested commitment. Use the existing planning format and maintain current state rather than accumulating narrative updates. Stop at the planning scope requested; implementation can proceed when it is also authorized.
+Present the sequence or dependency model, the next actionable unit, significant assumptions, and evidence needed at decision points. Explain tradeoffs that affect the requested commitment. Use the project's planning, status, and evidence mechanisms. Where these are missing, propose a lightweight approach with the user. Follow the project's update and retention practices; the skill requires no particular tracker, document, or history format. Stop at the planning scope requested; implementation can proceed when it is also authorized.

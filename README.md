@@ -6,12 +6,15 @@ The aim is to carry an intention from discussion into working software while pre
 
 The skills apply across levels of abstraction, with their use guided by intent and context.
 
+The skill set and methodology are exploratory candidates for joint review and practical trials.
+
 ## Skills
 
 Choose a skill by the decision or result needed, the current level of abstraction, and the evidence available. Each skill can be used independently; a task can also move between skills as understanding develops.
 
 | Skill | When to apply it | Result |
 | --- | --- | --- |
+| [Orient to a project](skills/orient-project/SKILL.md) | When starting a new project, entering an existing one, or revisiting working norms | Shared context and compatible norms for skill use, status, and evidence |
 | [Frame intent](skills/frame-intent/SKILL.md) | When direction, meaning, or agreement is unclear, including when existing goals change | An intention, shared model, constraints, and recognizable success criteria |
 | [Plan work](skills/plan-work/SKILL.md) | When choosing scope, sequencing effort, or revising commitments | Achievable outcomes connected by dependencies and evidence checkpoints |
 | [Design a change](skills/design-change/SKILL.md) | When structure, behavior, or contracts need to be chosen or refined | A model and rationale precise enough for the next decision or implementation |
@@ -19,9 +22,11 @@ Choose a skill by the decision or result needed, the current level of abstractio
 | [Verify an outcome](skills/verify-outcome/SKILL.md) | When deciding whether a result meets requirements and serves its purpose | Evidence, findings, and a bounded judgment |
 | [Investigate a question](skills/investigate-question/SKILL.md) | When uncertainty or unexplained behavior blocks a decision | A supported answer, remaining uncertainty, and an actionable conclusion |
 | [Release a change](skills/release-change/SKILL.md) | When carrying a prepared result into use | A verified transition or a prepared action ready for required authorization |
-| [Improve a method](skills/improve-method/SKILL.md) | When deciding whether to adopt a change to a practice or skill | A comparison with evidence and an adoption decision |
+| [Improve a method](skills/improve-method/SKILL.md) | When studying evidence from use or deciding whether to change a practice or skill | Findings, candidate improvements, or an evidence-based adoption decision |
 
 [Development flow](DEVELOPMENT.md) explains how phase and abstraction guide skill selection. [Evaluation](EVALUATION.md) provides a method and concrete tasks for examining the skills. Each directory under `skills/` contains a self-contained `SKILL.md` and discovery metadata in `agents/openai.yaml`.
+
+The project sets the organizational context for skill use. Orientation discovers existing norms and helps establish missing ones with the user. Skills offer suggestions and adapt to those choices. This repository's own layout and maintenance practices apply to developing the collection here.
 
 ## Models as Communication
 
@@ -63,6 +68,8 @@ Applied here, that means making the confusion visible, deciding what improvement
 ## Improving Through Experiments
 
 Experimentation should improve both the software being developed and the skills used to develop it. These are separate questions: a successful implementation provides evidence about that result; evaluating a skill requires examining how the method contributed.
+
+Ordinary use in other projects can provide evidence for later study and skill improvement. Collection and sharing follow the project's agreed arrangements, using available artifacts and observations. Studying that evidence can reveal questions for focused experiments without requiring everyday project work to become a process-improvement exercise.
 
 For a proposed improvement:
 

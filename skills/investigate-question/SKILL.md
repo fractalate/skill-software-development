@@ -19,10 +19,10 @@ List plausible explanations or alternatives that would lead to different actions
 
 Preserve a baseline and control relevant starting conditions. Change one meaningful factor when that isolates the question; explain confounding factors when it cannot. Use bounded, reversible experiments where possible and define when to stop, expand the scope, or seek missing access.
 
-Observe the result, update the explanatory model, and choose the next probe from the remaining uncertainty. Track evidence needed for the decision without accumulating a transcript of every action. A failure to reproduce limits the conclusion; it does not establish that the reported behavior is impossible.
+Observe the result, update the explanatory model, and choose the next probe from the remaining uncertainty. Use the project's evidence mechanisms and avoid duplicating observations already retained there. A failure to reproduce limits the conclusion; it does not establish that the reported behavior is impossible.
 
 ## Connect Findings to Action
 
 Separate an observed correlation, a supported mechanism, and an unresolved possibility. State how the findings affect the original decision. If a remedy is requested, verify it against the preserved reproduction and relevant surrounding behavior. When an urgent mitigation is needed, distinguish its operational effect from evidence of the underlying cause.
 
-Deliver the answer, supporting observations, remaining uncertainty, and the recommended action. Preserve a useful reproduction or focused evidence record when needed for future work. Update durable explanations when findings change their meaning. Stop when further investigation would not materially change the requested decision or when a defined limit is reached.
+Deliver the answer, supporting observations, remaining uncertainty, and the recommended action. Preserve useful reproductions and observations through the project's agreed practices, suggesting missing arrangements with the user. Fit updates to its existing organization and retention needs. Stop when further investigation would not materially change the requested decision or when a defined limit is reached.

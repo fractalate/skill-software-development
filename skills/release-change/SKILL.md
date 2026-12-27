@@ -9,7 +9,7 @@ Connect a prepared change to successful use in its intended context. Tailor the 
 
 ## Model the Transition
 
-Identify the exact artifact or revision, intended destination, current state, consumers, and evidence of readiness. Inspect the project's existing release procedures and tools. Resolve ambiguity about the artifact or target before an external mutation.
+Identify the exact artifact or revision, intended destination, current state, consumers, and evidence of readiness. Inspect available project procedures and tools. Where arrangements are missing, develop a transition suited to the project with the user. Resolve ambiguity about the artifact or target before an external mutation.
 
 Model what changes during the transition: dependencies, compatibility, persistent state, configuration, access, and responsibilities. Connect the artifact's local checks to the behavior expected in use. Identify which assumptions can only be checked in the target context.
 
@@ -27,4 +27,4 @@ Carry out the authorized action using the established workflow. Verify which art
 
 Use the predetermined observations to continue, stop, or recover. Distinguish an operation accepted by a tool from a change available to its consumers, and distinguish availability from evidence of the intended outcome.
 
-Deliver the artifact and destination, actual transition status, verification evidence, recovery actions taken, and remaining observations or responsibilities. A handoff should leave its recipient able to use or operate the result with the necessary context.
+Deliver the artifact and destination, actual transition status, verification evidence, recovery actions taken, and remaining observations or responsibilities. Use the project's agreed status and evidence mechanisms, preserving useful operational results where available. Suggest missing arrangements with the user. A handoff should leave its recipient able to use or operate the result with the necessary context.
