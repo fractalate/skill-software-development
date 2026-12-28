@@ -17,6 +17,8 @@ The arrows describe relationships that remain active as work progresses. A proje
 
 A commitment allocates effort or makes a choice harder to reverse. Before a consequential commitment, examine the assumptions it depends on and the evidence needed to support it. New evidence can change the model, the plan, or the intention itself.
 
+Planning tests whether the existing model can support the proposed work under actual constraints. A contradiction can make model revision the next outcome: identify the mismatch, propose the affected concepts or contracts for revision, revise within the authorized scope, then resume planning from that model. An unresolved model defect should remain visible rather than being hidden in implementation tasks. Implementation can discover a later contradiction and return work to the same model-and-plan feedback path.
+
 The project's lifecycle and working practices give activities their immediate purpose and emphasis. Activities can recur or proceed concurrently; their sequence depends on the project's dependencies, uncertainty, and constraints. Development continues as outcomes are observed in use and new needs emerge.
 
 ## Project Orientation
@@ -47,6 +49,8 @@ Choose the smallest useful scope. An explicit request for implementation with su
 
 Planning organizes effort and commitments; design determines the structure and behavior of the solution. Verification assesses a claim about a result; investigation resolves a question that affects a decision. Each skill includes the local modeling and experimentation its task needs. Use another skill when its distinct result becomes useful.
 
+A working draft supplies evidence for structural refinement. Follow an ordinary path, a consequential failure, or a plausible change to examine responsibility, state ownership, and what callers must understand. Revise the structure and reconnect discoveries to the model. This applies the collection's modeling and feedback practices to code without prescribing a style, architecture, or separate phase for every edit.
+
 A handoff carries the intention, relevant model and decisions, constraints, and evidence needed by its next consumer. Preserve uncertainties that can change the next action, the action's owner and authorization, and corrections or cancellations that affect what remains to do. Scale the representation to the task; existing artifacts or a concise explanation may be sufficient.
 
 ## Modeling and Experimentation Within Skills
@@ -54,6 +58,8 @@ A handoff carries the intention, relevant model and decisions, constraints, and 
 Modeling makes the important reasoning available for examination. An experiment tests an assumption that can affect a decision. Use a baseline, a question, a discriminating observation, and a stopping condition suited to the consequences. Routine checks can verify a clear requirement; consequential uncertainty may justify a focused experiment.
 
 Keep product evidence and method evidence distinct. A successful result establishes something about that result. Assessing whether a skill improves results requires comparable trials of the method. The [evaluation guide](EVALUATION.md) describes that comparison.
+
+Personal analytics, shared reporting, and method studies can have separate collection scopes and destinations. Their chosen mechanisms follow applicable agreements and preferences. Focused comparisons define measurements and independent units before analyzing outcomes; repeated observations within a run do not create independent replications. The bundled [study guide](skills/improve-method/references/designing-a-study.md) covers measurement, comparison, and interpretation.
 
 ## Foundations
 

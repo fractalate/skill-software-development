@@ -62,6 +62,8 @@ Different purposes may call for different representations: a short explanation, 
 
 A useful model helps us ask better questions, expose disagreements, explain behavior, and reason about changes. It should remain useful between conversations and as implementation develops. The amount of detail should serve that purpose.
 
+Code is also a representation of the model. Its ownership, interfaces, state, and control flow should let a maintainer follow the relevant meaning without reconstructing the implementation conversation. A first working structure can expose a better model or a simpler boundary; deliberate refinement connects those discoveries back to the application. Planning checks whether a model can support the intended work in practice and can redirect into model revision before committing dependent implementation.
+
 ## A Foundation for Modeling
 
 A strong modeler needs a repertoire of established practices and the judgment to apply them. Context affects which practices fit, but we can begin with defensible defaults and explain the reasons for them.
@@ -89,6 +91,8 @@ Experimentation should improve both the software being developed and the skills 
 
 Ordinary use in other projects can provide evidence for later study and skill improvement. Collection and sharing follow the project's agreed arrangements, using available artifacts and observations. Studying that evidence can reveal questions for focused experiments without requiring everyday project work to become a process-improvement exercise.
 
+Personal session analytics, project or organization reporting, and skill evaluation can have independent purposes and arrangements. Applicable user preferences and policies establish collection scope, settings locations, and mechanisms. The skills assume no particular agent runtime, storage system, or capture service. Evidence retained for analysis need not become the agent's working context.
+
 Clear failures can justify proportionate instruction changes while the method is exploratory. Adoption of a correction and evidence that it improves outcomes are separate judgments. For a focused comparison of a proposed improvement:
 
 1. Describe the difficulty and the change we expect to see.
@@ -97,7 +101,9 @@ Clear failures can justify proportionate instruction changes while the method is
 4. Examine correctness, clarity, effort, and unintended consequences. Use observations and feedback alongside measurements where appropriate.
 5. Record what happened, the limits of the evidence, and whether to retain, revise, or reject the change.
 
-For modeling, useful evidence includes whether a representation communicates its intended meaning, supports a decision, exposes an overlooked assumption, or helps carry a change correctly into code. The effort of creating and maintaining it also matters.
+For modeling, useful evidence includes whether a representation communicates its intended meaning, supports a decision, exposes an overlooked assumption, or helps carry a change correctly into code. Reading and change tasks can examine whether a maintainer can find a rule, explain a failure, or extend a responsibility coherently. The effort of creating and maintaining the representation also matters.
+
+Focused studies define their experimental unit, measurement sources and scales, treatment of missing or unsuccessful work, comparison conditions, and stopping rule before interpreting results. Responses inside one run are not independent replications. The bundled [study guide](skills/improve-method/references/designing-a-study.md) develops these choices and their analysis limits.
 
 Evidence from one task can support a specific correction. Claims that a method reliably improves outcomes need comparisons across relevant tasks and repetition when variability could affect the conclusion. Keep the effort proportionate to the uncertainty and consequences of the decision.
 
@@ -106,3 +112,5 @@ Evidence from one task can support a specific correction. Claims that a method r
 * Abby Covert. *[How to Make Sense of Any Mess](https://www.howtomakesenseofanymess.com/).* 2014.
 * David Thomas and Andrew Hunt. [*The Pragmatic Programmer: Your Journey to Mastery*](https://www.informit.com/store/pragmatic-programmer-your-journey-to-mastery-20th-anniversary-9780135957059). 2nd ed., 20th Anniversary Edition. Addison-Wesley Professional, 2019.
 * John Ousterhout. [*A Philosophy of Software Design*](https://web.stanford.edu/~ouster/cgi-bin/book.php). 2nd ed. Yaknyam Press, 2021.
+* Claes Wohlin et al. [*Experimentation in Software Engineering*](https://link.springer.com/book/10.1007/978-3-662-69306-3). 2nd ed. Springer, 2024.
+* NIST/SEMATECH. [*Engineering Statistics Handbook*](https://www.itl.nist.gov/div898/handbook/). Practical references for measurement, experimental design, and analysis.
