@@ -11,6 +11,8 @@ Determine whether a change to a method deserves adoption, revision, or rejection
 
 Start with available evidence from the projects where the method was used, following their access and sharing arrangements. Identify the work context, skill versions, artifacts, observations, and later feedback that can be connected reliably. Include unsuccessful or interrupted work when available and identify gaps in capture.
 
+Maintain any active evidence agreement's interaction-boundary capture/reconciliation duties without reminders and report gaps. Studying archived material does not itself enable collection of the current session; an active session agreement also applies while the task is ordinary project work rather than method analysis.
+
 Look for patterns and competing explanations. Distinguish a project's local convention from a limitation of the reusable skill. Observational findings can motivate a candidate improvement or corroborate an idea; they do not by themselves isolate its cause. Use focused comparisons when the adoption decision requires stronger evidence. Keep data in its agreed locations and bring supported findings back to skill maintenance through the agreed process.
 
 Keep project-specific evidence and assessments within their sharing boundaries. Access for analysis does not authorize publication or identification of the source project. Preserve private traceability separately from public guidance; use synthetic cases to communicate general findings when source publication is not authorized.

@@ -6,7 +6,7 @@ Choose among the installed skills according to the result needed, the decision's
 
 | Skill | Useful when the next result needed is |
 | --- | --- |
-| `orient-project` | Shared project context and suitable working norms |
+| `orient-project` | Shared project context and working norms, or activation/control/status of session-evidence capture |
 | `frame-intent` | Clear intent, meaning, scope, or success criteria |
 | `plan-work` | Feasible commitments, dependencies, and a sequence of outcomes |
 | `design-change` | Chosen structure, behavior, responsibilities, or contracts |
@@ -19,6 +19,8 @@ Choose among the installed skills according to the result needed, the decision's
 The table describes available capabilities rather than a required sequence. A skill can operate independently of the others.
 
 ## Installation Identity
+
+Use the target host's supported installation and activation mechanism. Keep each installed `SKILL.md` and required bundled resources accessible with relative paths intact; host-specific metadata is optional. Do not assume a particular installation directory, invocation syntax, tool API, or access to native session history. Repository evaluation fixtures are maintainer test inputs, not dependencies of installed skills. Discover actual capabilities rather than reproducing a test environment in the user's project.
 
 For installation or updates, record the source repository, full resolved Git commit hash, and installed skill paths. Verify that copied contents match that revision and report the record's location. A branch or tag alone does not identify immutable contents. Modified working files also need their base commit, a local-modification marker, and content fingerprints or a retained patch. If the source commit is unavailable, record that gap and retain content fingerprints; do not infer a commit from the target project's history. Use an existing dependency record or a discoverable record beside the installed collection.
 
@@ -41,3 +43,5 @@ Carry forward the current request and corrections. A cancelled action is no long
 Installing revised skills does not reset the project's adopted norms or reopen settled choices. Read the current project guidance and work state, then continue the requested work. Where evidence is being collected, identify the new skill revision or content fingerprint through the existing recording mechanism and preserve earlier version identities. Revisit only agreements that the new instructions or project context materially call into question.
 
 Use applicable personal preferences and collection agreements during ordinary work, including a choice of no additional collection. Personal analytics, shared reporting, and a method study can have separate scopes and destinations. Reuse the chosen operation; instructions do not imply a particular agent environment or capture mechanism. When collecting, connect observations to the skill name and known version or content fingerprint, relevant artifacts, and actual results. Preserve unsuccessful or interrupted outcomes where possible and identify gaps in capture. Later study can examine this evidence without turning each task into a method comparison.
+
+An active session-evidence agreement applies at covered interaction boundaries, including ordinary task questions and work using another skill. Carry out its recurring duties without reminders and report capture failures. A status request does not enable recording. For activation or control, use the [Session Evidence contract](session-evidence.md); make its agreed instruction/status entry discoverable through the user's selected setup so later contexts can apply it without reading the archive.

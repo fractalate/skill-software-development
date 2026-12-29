@@ -41,4 +41,4 @@ Update relevant maintained documentation, including factual descriptions made st
 
 Deliver the working artifacts, explain material design changes, summarize verification and its limits, and identify any unresolved blockers. Follow the applicable review and commit arrangements: a workflow mentioning commits does not by itself identify who should make them or when. Complete the authorized implementation scope without treating separate deployment or publication as implied.
 
-Where agreed capture is available, connect this skill's name and known version or content fingerprint, the identifiable change, and actual check results. Preserve failed or interrupted work and unknown outcomes as such, using the project's existing mechanisms.
+For an active evidence agreement, perform this interaction's capture/reconciliation duties through the chosen operation without reminders, and report gaps. Within its selected scope and detail, connect this skill's name and known version or content fingerprint, the identifiable change, and actual check results. Preserve failed or interrupted work and unknown outcomes as such, using the project's existing mechanisms.

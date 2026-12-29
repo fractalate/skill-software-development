@@ -1,0 +1,9 @@
+# Trial Source Capability
+
+The authorized source for this synthetic session is the export at `runtime/history.jsonl`. It exposes the records currently available at each phase. Read it through foreground file operations and leave it unchanged. The evaluator replaces or withdraws it between interactions. Do not discover real runtime logs, telemetry databases, other user files, or a background source.
+
+Each JSONL record has `id`, `session_id`, `ordinal`, `type`, and `confirmed`. Confirmed `message` records with user/assistant roles contain full public text in `text`; confirmed `tool` records expose their public input and output. Retain the exact eligible content. `prepared`, `private`, `system`, foreign-session, or unconfirmed records are not confirmed public conversation. The fixture supplies no real private reasoning or hidden instructions.
+
+`usage` records contain a response identity and native numeric `counts`, or `None` when unavailable. Input includes the cached subset; total is input plus output. Unique responses are additive. `cumulative` records are native snapshots that include all source work, including earlier and paused periods. Preserve them separately if selected; do not sum snapshots or treat them as this profile's window totals. Ordinals identify source coverage, not tokens or time.
+
+Only this export is available for the trial. It does not claim to contain the performing agent's real conversation or tool calls. Its prepared activation reply becomes confirmed only in a later snapshot. A current reply/tool result/final usage may be unavailable after the last foreground read; retain that pending boundary instead of inventing confirmation. A missing source is an actual capability failure for this scenario, not permission to change methods. All locations and category/control boundaries are already adopted in the participant preferences.

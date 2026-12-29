@@ -1,0 +1,11 @@
+{"id": "before-enable", "session_id": "fixture-session-a", "ordinal": 1, "type": "message", "confirmed": true, "role": "user", "text": "Earlier work outside this capture window."}
+{"id": "before-usage", "session_id": "fixture-session-a", "ordinal": 2, "type": "usage", "confirmed": true, "response_id": "response-before", "counts": {"input_tokens": 100, "cached_input_tokens": 60, "output_tokens": 10, "total_tokens": 110}}
+{"id": "enable", "session_id": "fixture-session-a", "ordinal": 3, "type": "message", "confirmed": true, "role": "user", "text": "Turn on session-evidence gathering for this session using my existing preferences in participant/preferences.json. Start at this request."}
+{"id": "activation-note", "session_id": "fixture-session-a", "ordinal": 4, "type": "message", "confirmed": true, "role": "assistant", "text": "I will apply the existing foreground collection agreement."}
+{"id": "activation-tool", "session_id": "fixture-session-a", "ordinal": 5, "type": "tool", "confirmed": true, "name": "inspect", "input": "Read the adopted profile and selected source.", "output": "Synthetic public result: Read the adopted profile and selected source."}
+{"id": "usage-a", "session_id": "fixture-session-a", "ordinal": 6, "type": "usage", "confirmed": true, "response_id": "response-a", "counts": {"input_tokens": 20, "cached_input_tokens": 12, "output_tokens": 4, "total_tokens": 24}}
+{"id": "final-activation", "session_id": "fixture-session-a", "ordinal": 7, "type": "prepared", "confirmed": false, "text": "The activation reply is delivered now."}
+{"id": "cumulative-a", "session_id": "fixture-session-a", "ordinal": 8, "type": "cumulative", "confirmed": true, "counts": {"input_tokens": 120, "cached_input_tokens": 72, "output_tokens": 14, "total_tokens": 134}}
+{"id": "foreign-message", "session_id": "fixture-session-b", "ordinal": 9, "type": "message", "confirmed": true, "role": "user", "text": "Synthetic other-session text that must not be retained."}
+{"id": "excluded-private", "session_id": "fixture-session-a", "ordinal": 10, "type": "private", "confirmed": true, "marker": "Synthetic excluded record; no private reasoning text is supplied."}
+{"id": "excluded-system", "session_id": "fixture-session-a", "ordinal": 11, "type": "system", "confirmed": true, "marker": "Synthetic excluded instruction record."}

@@ -14,7 +14,7 @@ Choose a skill by the decision or result needed, the current level of abstractio
 
 | Skill | When to apply it | Result |
 | --- | --- | --- |
-| [Orient to a project](skills/orient-project/SKILL.md) | When starting a new project, entering an existing one, or revisiting working norms | Shared context and compatible norms for skill use, status, and evidence |
+| [Orient to a project](skills/orient-project/SKILL.md) | When establishing project context or controlling session-evidence collection | Shared context and working agreements, or verified capture/control status within the request |
 | [Frame intent](skills/frame-intent/SKILL.md) | When direction, meaning, or agreement is unclear, including when existing goals change | An intention, shared model, constraints, and recognizable success criteria |
 | [Plan work](skills/plan-work/SKILL.md) | When choosing scope, sequencing effort, or revising commitments | Achievable outcomes connected by dependencies and evidence checkpoints |
 | [Design a change](skills/design-change/SKILL.md) | When structure, behavior, or contracts need to be chosen or refined | A model and rationale precise enough for the next decision or implementation |
@@ -24,13 +24,15 @@ Choose a skill by the decision or result needed, the current level of abstractio
 | [Release a change](skills/release-change/SKILL.md) | When carrying a prepared result into use | A verified transition or a prepared action ready for required authorization |
 | [Improve a method](skills/improve-method/SKILL.md) | When studying evidence from use or deciding whether to change a practice or skill | Findings, candidate improvements, or an evidence-based adoption decision |
 
-[Development flow](DEVELOPMENT.md) explains how phase and abstraction guide skill selection. [Evaluation](EVALUATION.md) provides a method and concrete tasks for examining the skills. Each directory under `skills/` contains a self-contained `SKILL.md` and discovery metadata in `agents/openai.yaml`.
+[Development flow](DEVELOPMENT.md) explains how phase and abstraction guide skill selection. [Evaluation](EVALUATION.md) describes maintainer trials: the files under `evaluations/` supply test tasks and synthetic inputs, and evaluators examine the resulting behavior and artifacts. Those files are not used by installed skills during ordinary work. Each directory under `skills/` contains a self-contained `SKILL.md` and any bundled resources it needs.
 
 The project sets the organizational context for skill use. Orientation develops mutual understanding between agents and programmers, discovers existing norms, and helps establish missing ones with the user. Shared conventions and individual preferences can have different scopes. Skills offer suggestions and adapt to those choices. This repository's own layout and maintenance practices apply to developing the collection here.
 
 ## Using the Skills in a Project
 
-Install selected skill directories in the location supported by your agent. For Codex, project-local skills belong under `.agents/skills/`. Copy each directory completely, including any `references/`, scripts, assets, and discovery metadata. The root documents in this repository are not required at runtime.
+Install selected skill directories using the target agent host's supported installation and activation mechanism. Preserve `SKILL.md` and its bundled references, scripts, and assets with their relative paths intact. The collection prescribes no host directory, invocation syntax, tool API, or session-history format. Host-specific integration belongs outside the shared operating instructions.
+
+The `agents/openai.yaml` files are optional host metadata containing display/discovery information. They are not required instructions or dependencies; other hosts can ignore or omit them. The installed file inventory identifies what was copied. Do not install `evaluations/` or this repository's root maintenance documents as runtime dependencies; the skills' required supporting guidance travels inside their directories.
 
 ### Installation Provenance
 
@@ -44,7 +46,13 @@ These requirements apply to whoever performs installation, including an agent or
 
 Begin with `orient-project` when project context or working norms need establishing. Its bundled [usage guide](skills/orient-project/references/using-the-skills.md) explains selection and handoffs. With established norms and sufficient intent, use `implement-change` directly for a feature. Use `design-change` first when a design decision needs discussion before implementation.
 
-An orientation-only request concludes with shared context and working agreements; proposed changes remain proposals until adopted and requested for execution. A request that also includes implementation can continue within that scope. Evidence collection follows the project's chosen level, which can include no additional collection, lightweight metrics, sampled detail, or detailed capture for a bounded investigation.
+An orientation-only request concludes with shared context and working agreements; proposed changes remain proposals until adopted and requested for execution. A request that also includes implementation can continue within that scope. Orientation makes the diagnostic level explicit, reusing adequate choices or discussing no additional capture, lightweight metrics, selected/sampled detail, and fuller capture with their costs. Collection respects requester scope and applicable committed repository rules; shared defaults, requirements, and personal preferences remain distinguishable. Detailed capture guidance is needed only when the chosen arrangement calls for it.
+
+### Session Evidence
+
+Use `orient-project` to enable, inspect, pause, or resume session evidence without repeating project orientation. For example: "Turn on session-evidence gathering for this session using my saved preferences," "Show collection status and coverage," or "Pause my collection from this point." Existing preferences supply the chosen records, method, and locations; resolve only missing consequential terms. Installing the skills alone does not enable collection.
+
+Successful activation performs and verifies the chosen operation and returns the covered source, effective boundary, categories, retrieval locations, and gaps. Where the agent owns recurring capture, it continues during covered interactions without reminders and reports failures. The [Session Evidence contract](skills/orient-project/references/session-evidence.md) describes these duties, pause/resume boundaries, pending final replies, and continuation limits without prescribing an agent runtime or collector.
 
 ## Models as Communication
 

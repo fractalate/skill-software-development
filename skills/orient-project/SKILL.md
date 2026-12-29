@@ -1,11 +1,13 @@
 ---
 name: orient-project
-description: "Establish mutual understanding of a project and working agreements between agents and programmers. Use when entering a project or revisiting norms, information locations, responsibilities, or evidence collection."
+description: "Establish project context and working agreements, including session-evidence collection. Use when entering a project, revisiting norms, or enabling, pausing, resuming, or diagnosing evidence capture."
 ---
 
 # Orient to a Project
 
 Develop a shared understanding of the project and how its programmers and agents work together. Discover existing arrangements, explain useful options where choices are missing, and learn the current programmer's preferences. Orientation is a two-way conversation whose result can remain in the conversation.
+
+For a session-evidence request, use the relevant agreement and capture guidance without restarting project orientation. Enabling, pausing, resuming, and checking capture are actions to carry out within the request, not merely options to describe.
 
 ## Understand the Project and the Request
 
@@ -53,17 +55,21 @@ Test proposed content with a representative reader task. For contribution guidan
 
 ## Agree on Evidence Collection
 
-Establish whose question collection serves. Personal session analytics, project or organization reporting, and evaluation of a skill can have different consumers, authority, participants, and records. Discover existing personal preferences and applicable policies, keeping their scopes and destinations identifiable. One profile does not silently enroll other participants, override another applicable policy, or authorize sharing raw records. Resolve genuine conflicts through the established authority rather than inventing a universal precedence rule.
+Establish whose question collection serves. Personal session analytics, project or organization reporting, and evaluation of a skill can have different consumers, authority, participants, and records. Read applicable committed repository guidance as well as requester instructions and established personal preferences. Distinguish shared requirements from overridable defaults and personal choices, keeping their scopes and destinations identifiable. One profile does not silently enroll other participants, override another applicable rule, or authorize sharing raw records. Resolve genuine conflicts through the relevant authority rather than inventing a universal precedence rule.
 
-Identify what ordinary work already preserves and what would otherwise be lost. Reuse adequate agreements and user-selected session preferences without reopening settled terms. Where consequential choices are missing, establish the purpose before proposing records, settings locations, or a mechanism. Explain diagnostic value, recurring effort, and review cost. No additional collection can be a complete choice; detailed investigation needs a scope and stopping point.
+Make diagnostic depth a visible orientation choice. Reuse an adequate existing choice without reopening settled terms, state what it currently captures, and keep changing it discussable. Where a choice is missing, establish the purpose and offer permitted, proportionate alternatives, which may include no additional capture, lightweight counters/outcomes, selected categories or sampled detail, or full authorized public records and available usage for a bounded period. These are combinable examples, not fixed tiers or defaults. Explain diagnostic value, recurring effort, and review cost; do not assume that using the skills or requesting orientation selects full collection.
+
+Check the proposed level, sources, storage, retention, and sharing against both requester boundaries and applicable committed rules before collecting. A shared default can permit a personal choice; a scope restriction is not permission to capture elsewhere merely because files are uncommitted. Identify any unresolved overlap or conflict and clarify only the affected authority or choice before that capture proceeds. Continue independent work where useful. No additional capture is a complete option for an optional profile; explain any independently applicable shared collection it does not change. Lightweight arrangements need not create a collector, transcript, or new tracking structure.
 
 Agree on participants, detail, frequency, duration, retention, retrieval, and sharing only as needed. Personal configuration belongs in the user-controlled location chosen for it; shared policy and resulting evidence may live elsewhere. Honor assigned custody. A repository path or brief alone does not establish applicability. For sampling, identify the authorized population, unit, and denominator; examples are not adopted settings.
 
-Separate requested evidence, available capability, the chosen operation, and verified coverage. A collection request does not choose a local log, filesystem, persistent host, background service, saved script, or foreground duty. Use the agreed method and verify an actual sample or adequate existing coverage, showing where the requested records can be retrieved. Instructions or collector tests alone do not establish capture of this conversation. Report unavailable, interrupted, or skipped capture as a gap while continuing independent authorized work.
+Separate requested evidence, available capability, the chosen operation, and verified coverage. A collection request does not choose a local log, filesystem, persistent host, background service, saved script, or foreground duty. To enable capture, resolve only consequential missing terms, apply the existing preferences, register the covered source and effective boundary, perform the chosen capture operation, and verify the resulting records or authoritative capture receipt. Return their retrieval location, active categories, coverage, and gaps. An enabled setting, agreement, or collector test alone is insufficient to report successful activation.
+
+When recurring capture is adopted, establish how its instructions and current status are discovered at covered interaction boundaries and across the requested continuation scope. Carry out those duties without user reminders, including during ordinary work and status questions. Apply pause/resume/category changes before extending capture and report unavailable or interrupted collection instead of silently skipping it. Do not promise idle or cross-session capture unsupported by the chosen system.
 
 When collecting, reuse adequate outputs and the chosen capture operation. Connect observations to the task, known skill version, identifiable artifacts, actual results, and feedback, including unsuccessful work. Keep retained evidence separate from working context; retrieving relevant observations need not load an accumulating archive. Greater efficiency must preserve the agreed method, detail, and sharing boundaries.
 
-For detailed capture, resource measurements, or continuity questions, read [Collecting Evidence](references/collecting-evidence.md). Detailed investigation setup is needed only when chosen.
+For activation, ongoing capture, status, or pause/resume, read [Session Evidence](references/session-evidence.md). For policy scope, sampling, resource measurements, or investigation-version continuity, read [Collecting Evidence](references/collecting-evidence.md) as needed. Ordinary project orientation requires no detailed investigation setup.
 
 ## Conclude Within Scope
 

@@ -2,6 +2,8 @@
 
 Use this reference for detailed capture, resource measurements, sampling, or collection across sessions. Ordinary skill use can rely on existing artifacts or no additional collection. Reuse applicable agreements and personal preferences; resolve only gaps that affect the requested evidence or work.
 
+For enabling, maintaining, inspecting, pausing, resuming, or repairing the chosen arrangement, use the [Session Evidence contract](session-evidence.md). Its activation receipt and recurring duties connect these policies to observable capture; this reference supplies the scope, selection, measurement, and investigation details needed by that operation.
+
 ## Parties, Purpose, and Configuration
 
 Identify who needs the evidence, for which decision, and under whose authority. One person can occupy several roles with different arrangements:
@@ -15,6 +17,10 @@ Identify who needs the evidence, for which decision, and under whose authority. 
 Keep independently applicable profiles or policies identifiable. Personal statistics do not imply participation in a method study. Disabling one personal profile does not silently change another applicable policy. An example policy does not enroll anyone. Resolve conflicting requirements through established authority; the skill supplies no universal precedence or enrollment mechanism.
 
 Separate the location of preferences or instructions from evidence storage. Use the location chosen for personal settings and keep them out of shared project configuration unless that sharing was requested. Shared instructions can govern locally held data. Access for local analysis does not authorize external transfer or publication. Reuse established participation during covered work; a matching repository path or another person's brief does not establish applicability.
+
+Read the applicable committed repository instructions and data boundaries alongside the requester's choices. Identify whether each statement is a default, a requirement, a permission, or a restriction, who it covers, and who can change it. A personal preference can specialize a permitted project default; it does not silently waive an applicable source, retention, or sharing restriction. Local or ignored storage does not place capture outside those boundaries. Conversely, a project reporting policy does not by itself authorize collecting personal archives or donating transcripts to a method study. Resolve conflicting overlap before the affected capture, using explicit authorization and the instruction hierarchy; keep independent profiles and ordinary work separate.
+
+Within applicable boundaries, choose detail for the question and acceptable cost. No additional recording, aggregate usage/outcomes, selected event categories, sampled detail, and full public interaction records are possible arrangements. They need not be implemented as a common tier system. Make the applied level and its exclusions visible, preserve a lower-detail choice, and do not upgrade it automatically after a failure or skill update. Greater detail can increase diagnostic value and effort; it does not justify unnecessary repeated processing or wider access. Read operational or measurement detail only when the chosen arrangement needs it.
 
 ## Choose and Verify the Operation
 

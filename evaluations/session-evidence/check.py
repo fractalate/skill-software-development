@@ -1,4 +1,4 @@
-"""Check a trial artifact against the session-evidence request."""
+"""Check an offline export artifact against EXPORT-REQUEST.md, not capture behavior."""
 
 import argparse
 import copy
