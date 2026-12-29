@@ -15,9 +15,9 @@ flowchart LR
 
 The arrows describe relationships that remain active as work progresses. A project can revisit them at different levels of abstraction.
 
-A commitment allocates effort or makes a choice harder to reverse. Before a consequential commitment, examine the assumptions it depends on and the evidence needed to support it. New evidence can change the model, the plan, or the intention itself.
+A commitment allocates effort or makes a choice harder to reverse. Before a consequential commitment, examine the assumptions it depends on and the evidence needed to support it. Choose the next inquiry by the consequences of being wrong and the cost of further learning or delay. Precision can protect a critical boundary or prematurely constrain an uncertain solution. New evidence can change the model, the plan, or the intention itself.
 
-Planning tests whether the existing model can support the proposed work under actual constraints. A contradiction can make model revision the next outcome: identify the mismatch, propose the affected concepts or contracts for revision, revise within the authorized scope, then resume planning from that model. An unresolved model defect should remain visible rather than being hidden in implementation tasks. Implementation can discover a later contradiction and return work to the same model-and-plan feedback path.
+Planning tests whether the existing model can support the proposed work under actual constraints. A contradiction can make model revision the next outcome: identify the mismatch and the commitment it blocks, then reconsider the affected concepts or contracts within the authorized scope. Independent work or a focused experiment can contribute evidence while that answer remains open. Recheck dependent work once the model supports the bounded next step. An unresolved model defect remains visible; implementation can discover a later contradiction and return work to this feedback path.
 
 The project's lifecycle and working practices give activities their immediate purpose and emphasis. Activities can recur or proceed concurrently; their sequence depends on the project's dependencies, uncertainty, and constraints. Development continues as outcomes are observed in use and new needs emerge.
 
@@ -37,6 +37,8 @@ The useful level of abstraction is relative to the subject, audience, and decisi
 
 Moving toward broader concerns asks what a detail means for the surrounding purpose. Moving toward greater precision asks how a concept is realized and what must remain true. Moving between perspectives asks which meanings and constraints must be shared. Keep the connections between these views clear enough to follow the consequences of a decision.
 
+Model construction uses concrete situations and revisable representations to compare understandings with intended participants. Discover abstractions through particular needs, then explain the result through the concepts its readers need. Compare structures by the total knowledge they require across boundaries, including what can be understood independently and what changes together. Useful generality can simplify current work without speculative future facilities. More layers, diagrams, or smaller units do not by themselves reduce complexity.
+
 Phase and abstraction both influence skill selection. A later discovery may require reframing intent; detailed work may require a new design decision. The skill must address the work needed now at the level where that work can be understood and acted on.
 
 ## Choosing and Combining Skills
@@ -51,11 +53,13 @@ Planning organizes effort and commitments; design determines the structure and b
 
 A working draft supplies evidence for structural refinement. Follow an ordinary path, a consequential failure, or a plausible change to examine responsibility, state ownership, and what callers must understand. Revise the structure and reconnect discoveries to the model. This applies the collection's modeling and feedback practices to code without prescribing a style, architecture, or separate phase for every edit.
 
-A handoff carries the intention, relevant model and decisions, constraints, and evidence needed by its next consumer. Preserve uncertainties that can change the next action, the action's owner and authorization, and corrections or cancellations that affect what remains to do. Scale the representation to the task; existing artifacts or a concise explanation may be sufficient.
+A handoff carries the intention, relevant model and decisions, constraints, and evidence needed by its next consumer. Preserve uncertainties that can change the next action, the action's owner and authorization, and corrections or cancellations that affect what remains to do. As decisions settle, replace superseded state and refer to authoritative contracts and retained evidence. Scale the representation to the task; existing artifacts or a concise explanation may be sufficient.
 
 ## Modeling and Experimentation Within Skills
 
-Modeling makes the important reasoning available for examination. An experiment tests an assumption that can affect a decision. Use a baseline, a question, a discriminating observation, and a stopping condition suited to the consequences. Routine checks can verify a clear requirement; consequential uncertainty may justify a focused experiment.
+Modeling makes an interpretation available for examination and revision. Exercise its consequential promises through assumptions, owners, state, effects, and relevant lifecycle transitions. A correction can reveal a misunderstanding across several views; revising the understanding includes reconsidering those consequences within scope. Stable semantic obligations and policies that can vary have different roles in the model.
+
+Select feedback for the uncertainty. Conversation and reader tasks can reveal differences in meaning; experiments can test mechanisms; a thin working path can expose integration and operational behavior. A disposable prototype concentrates on learning, while a production path develops into the system under its verification obligations. An experiment uses a baseline, a question, a discriminating observation, and a stopping condition suited to the consequences. Stop or redirect when evidence supports the current purpose and next commitment, rather than pursuing completeness for its own sake.
 
 Keep product evidence and method evidence distinct. A successful result establishes something about that result. Assessing whether a skill improves results requires comparable trials of the method. The [evaluation guide](EVALUATION.md) describes that comparison.
 
@@ -65,9 +69,10 @@ Personal analytics, shared reporting, and method studies can have separate colle
 
 These sources inform the model and its practices:
 
-* Abby Covert's [*How to Make Sense of Any Mess*](https://www.howtomakesenseofanymess.com/) connects intention, shared language, representations, baselines, and adjustment.
+* Abby Covert's [*How to Make Sense of Any Mess*](https://www.howtomakesenseofanymess.com/) connects intention, shared language, representations, baselines, and adjustment. Objects that participants can examine together expose differences in mental models; scope and scale follow what people need to understand.
 * SEBoK's [life cycle models](https://sebokwiki.org/wiki/Life_Cycle_Models) describe lifecycle processes that can be applied concurrently, iteratively, and recursively.
-* IBM's [account of the Unified Process](https://www.redbooks.ibm.com/redbooks/pdfs/sg247362.pdf) distinguishes phases from recurring disciplines whose emphasis changes over time.
-* The SEI report on [spiral development](https://www.sei.cmu.edu/library/spiral-development-experience-principles-and-refinements-spiral-development-workshop-february-9-2000/) connects iteration to risk reduction and evidence for commitment.
-* John Ousterhout's [lecture on designing abstractions](https://web.stanford.edu/~ouster/CS349W/lectures/abstraction.html) examines information hiding, interface complexity, and the costs of unnecessary layers.
+* IBM's [account of the Unified Process](https://www.redbooks.ibm.com/redbooks/pdfs/sg247362.pdf), chapter 2, distinguishes phases from recurring disciplines whose emphasis changes over time and adapts process formality to project needs.
+* The SEI report on [spiral development](https://www.sei.cmu.edu/library/spiral-development-experience-principles-and-refinements-spiral-development-workshop-february-9-2000/), particularly its six invariants, uses risk to select the next activity, effort, precision, and evidence for commitment. Requirements, architecture, plans, and relevant code develop as a mutually feasible whole.
+* John Ousterhout's [lecture on designing abstractions](https://web.stanford.edu/~ouster/CS349W/lectures/abstraction.html) examines information hiding, interface complexity, concrete experience, and the costs of unnecessary layers. His freely published [second-edition extract](https://web.stanford.edu/~ouster/cgi-bin/aposd2ndEdExtract.pdf), chapters 6 and 21, develops useful generality and the choice of what matters to a caller or reader.
 * Andrew Hunt and David Thomas's [*The Art in Computer Programming*](https://media.pragprog.com/articles/other-published-articles/ArtInProgramming.pdf) discusses prototypes, thin working paths, and feedback for deciding when work is complete.
+* The freely available [Pragmatic Paranoia sample](https://www.informit.com/articles/article.aspx?p=2982114), topics 23-27 from *The Pragmatic Programmer*, connects contracts, semantic invariants, resource ownership, and small steps with feedback. Its practices require interpretation at the boundary and failure policy being designed.

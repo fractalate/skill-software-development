@@ -68,7 +68,7 @@ These directions inform each other. Implementation can expose an incomplete conc
 
 Different purposes may call for different representations: a short explanation, a diagram, a vocabulary, a state machine, or executable code. Each should make its scope and assumptions clear. Connections between representations should let us follow a decision from its purpose to its consequences.
 
-A useful model helps us ask better questions, expose disagreements, explain behavior, and reason about changes. It should remain useful between conversations and as implementation develops. The amount of detail should serve that purpose.
+A useful model helps us ask better questions, expose disagreements, explain behavior, and reason about changes. Developing it includes comparing understandings through revisable sketches, examples, or other representations with the people who need to use it. Concrete situations help discover the concepts; the resulting explanation introduces the concepts needed to understand the detail. The model should remain useful between conversations and as implementation develops.
 
 Code is also a representation of the model. Its ownership, interfaces, state, and control flow should let a maintainer follow the relevant meaning without reconstructing the implementation conversation. A first working structure can expose a better model or a simpler boundary; deliberate refinement connects those discoveries back to the application. Planning checks whether a model can support the intended work in practice and can redirect into model revision before committing dependent implementation.
 
@@ -91,7 +91,9 @@ Each practice should come with its rationale, conditions of use, costs, and reas
 
 The collection draws on Abby Covert's *How to Make Sense of Any Mess*: identify the mess, state the intent, face reality, choose a direction, measure the distance, play with structure, and prepare to adjust.
 
-Applied here, that means making the confusion visible, deciding what improvement would mean, examining existing conditions, and choosing models and actions that support the intention. We establish a baseline, try useful alternatives, and revisit our understanding as evidence accumulates. We can return to these activities whenever new information calls for it.
+Applied here, that means making the confusion visible, deciding what improvement would mean, examining existing conditions, and developing an understanding together. Concrete situations and provisional representations make assumptions and differences discussable. Comparing alternatives and exercising their promises supplies feedback that can refine the intention, model, plan, or implementation. These activities can overlap and recur.
+
+The next activity, its precision, and its duration depend on the consequences of unresolved uncertainty and the commitment being prepared. A discussion can test meaning; a reader task can test an explanation; an experiment or working implementation can test feasibility and behavior. We establish what feedback would support continuing or redirecting the work, preserving flexibility where early detail would constrain an uncertain solution. Sufficient understanding for a bounded step allows work to proceed and produce further evidence.
 
 ## Improving Through Experiments
 
@@ -105,7 +107,7 @@ Clear failures can justify proportionate instruction changes while the method is
 
 1. Describe the difficulty and the change we expect to see.
 2. Preserve the current method as a baseline and choose a task that can reveal the difference.
-3. Change a specific part of the method and compare results under comparable starting conditions.
+3. Define a coherent candidate change and compare results under comparable starting conditions. A revision spanning several skills is evaluated as that method; isolating one contribution requires a comparison designed for it.
 4. Examine correctness, clarity, effort, and unintended consequences. Use observations and feedback alongside measurements where appropriate.
 5. Record what happened, the limits of the evidence, and whether to retain, revise, or reject the change.
 

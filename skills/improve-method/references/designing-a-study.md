@@ -14,7 +14,7 @@ Selection for observation differs from assignment to baseline or candidate. A sa
 
 ## Define Measurements Before Comparing Results
 
-Operationalize qualities as observable tasks and criteria. Correctness can use requirements and independent examples. Understandability can use a reader finding a rule, explaining a transition, or carrying out a small change. Ownership can use the knowledge and responsibilities that a change crosses. Count corrective exchanges and user-supplied decisions when evaluating how the method contributed.
+Operationalize qualities as observable tasks and criteria. Correctness can use requirements and independent examples. Understandability can use a reader finding a rule, explaining a transition, or carrying out a small change. Ownership can use the knowledge and responsibilities that a change crosses. Examine corrective exchanges and user-supplied decisions when evaluating how the method contributed. Distinguish new learning or a changed preference from repair of an avoidable misunderstanding; fewer exchanges can also indicate that disagreement remained hidden. Define observations of whether feedback changes later behavior as well as the final artifact.
 
 For each important measure, establish:
 
@@ -27,7 +27,7 @@ For each important measure, establish:
 
 These definitions can live in existing study records; a new schema or file is unnecessary. Use criteria that distinguish task success from polished presentation. File count, code length, test count, and the existence of a plan are descriptions; they do not by themselves measure maintainability or method value. Ordinal reviewer ratings need explicit anchors and interpretation, not treatment as precise ratios.
 
-Verify measurement capability with a small pilot where needed: correct task/source identity, capture categories and windows, counter units/overlap, duplicate handling, and known missingness. Configuration describing stats-only capture does not prove that bodies are excluded. Do not replace unavailable measurements with zero. Declare whether pilot runs are included in the analysis; retain consequential protocol changes rather than quietly tuning the criteria to fit their results.
+Verify measurement capability with a small pilot where needed: correct task/source identity, capture categories and windows, counter units/overlap, duplicate handling, and known missingness. Pilot judgment criteria too: use common examples to check whether observers distinguish supported interpretation from polished presentation, productive discovery from avoidable repair, and observed behavior from inference. Record consequential disagreements and refine ambiguous criteria before depending on ratings. Configuration describing stats-only capture does not prove that bodies are excluded. Do not replace unavailable measurements with zero. Declare whether pilot runs are included in the analysis; retain consequential protocol changes rather than quietly tuning the criteria to fit their results.
 
 Follow the relevant parties' collection and sharing arrangements. Personal analytics, project reporting, and method evaluation can have independent purposes and recipients. An evaluation question does not authorize collecting every user's conversation or installing infrastructure. Preserve useful source values and derivation provenance within the agreed retention limits. Retain corrections in a way that distinguishes them from the original observations.
 

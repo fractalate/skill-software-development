@@ -28,7 +28,11 @@ For installation or updates, record the source repository, full resolved Git com
 
 A model communicates the concepts and relationships needed for a decision. It can connect details to broader intent, refine concepts toward implementation, or establish meaning between perspectives. Preserve those connections while choosing the precision the immediate work requires.
 
+Develop understanding through concrete situations, provisional representations, and feedback from the people who need to use them. A sketch or example can reveal a difference in meaning before a finished document. Choose the next activity and amount of detail from the consequences of unresolved uncertainty and the cost of learning more. Useful feedback may come from discussion, a reader task, a disposable experiment, or working software; each supports a different claim.
+
 Planning organizes effort; design determines how the solution works. Verification examines a claim about a result; investigation resolves an open question. A local design decision or check can be part of implementation without requiring a separate skill invocation.
+
+Intent, models, plans, and implementation can develop together. When a model cannot support the intended result, identify the commitment that depends on the missing answer and resolve that uncertainty before elaborating it. Independent authorized work and bounded experiments can continue. Carry discoveries back into the affected representations, then resume dependent work when the next step is supported. Neither a complete model nor every skill is a prerequisite to useful progress.
 
 With established norms and sufficient intent, a feature request can begin with `implement-change`. For a design decision that needs discussion first, use `design-change` and stop at the reviewable design. Proceed to implementation when it is within the user's authorized scope. An accepted design resolves a choice; it does not by itself request implementation. Revisit orientation when relevant project context is missing or changes.
 
@@ -39,6 +43,8 @@ An orientation-only request establishes mutual project context and working agree
 A useful handoff preserves intent, relevant models and decisions, constraints, evidence, and consequential uncertainty. Include who owns the next action and whether it is requested, proposed, or awaiting review when that distinction affects what happens next. Fit the handoff to existing communication and recording mechanisms; a conversation may suffice. Preserve personal preferences separately from shared conventions and distinguish proposed choices from adopted ones.
 
 Carry forward the current request and corrections. A cancelled action is no longer pending; later related work does not revive it. After an interruption, inspect what actually changed before continuing the remaining authorized work.
+
+As decisions settle or direction changes, replace superseded work state and identify the next useful action within scope. Link to authoritative contracts and retained evidence instead of accumulating their copies in the handoff. Keep lasting models explanatory and declarative; temporary status belongs in the project's chosen work mechanism.
 
 Installing revised skills does not reset the project's adopted norms or reopen settled choices. Read the current project guidance and work state, then continue the requested work. Where evidence is being collected, identify the new skill revision or content fingerprint through the existing recording mechanism and preserve earlier version identities. Revisit only agreements that the new instructions or project context materially call into question.
 
