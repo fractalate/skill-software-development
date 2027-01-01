@@ -28,7 +28,7 @@ Use the project root as the base for `.local/`. For example, a queue preview has
         events.json
 ```
 
-Use the same work ID across conversations and skills. A request to frame, evaluate, or plan ends at that deliverable. A request to implement includes the preparation and checks needed to finish the authorized scope. A direct fix can take one pass. When a check reveals a mistaken assumption, revise the affected decision and continue from there.
+Use the same work ID across conversations and skills. "Use intent-frame to plan the next step" asks for the next intended outcome in `INTENT.md`. A separate request for implementation steps calls for `work-plan` and `PLAN.md`. A request to implement includes the preparation and checks needed to finish the authorized scope. A direct fix can take one pass. When a check reveals a mistaken assumption, revise the affected decision and continue from there.
 
 See [Development flow](DEVELOPMENT.md) for the file formats and handoffs, and [Evaluation](EVALUATION.md) for maintainer trials. Tracking is opt-in. Each skill reads the local setting at entry. Missing settings mean off.
 

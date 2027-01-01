@@ -1,9 +1,11 @@
 ---
 name: intent-frame
-description: "Write a one-page software intention from a request, problem, or proposed feature. Use when the desired effect, scope, or meaning needs framing before a change is planned."
+description: "Frame the next software outcome in a one-page INTENT.md. Use for intent-frame or its former name frame-intent, including requests to plan the next step with this skill. Stop at the intention."
 ---
 
 # Frame intent
+
+When the user selects `intent-frame` (also called `frame-intent`), interpret "plan the next step" as choosing what the software should achieve next. Inspect the current implementation as needed to explain where the project stands. Write the intention and stop. Leave `PLAN.md`, implementation sequencing, and code to a separately requested task.
 
 Read `.local/skill-debug.json` at the project root on entry. Missing means off. For `cost`, `steps`, or `full`, follow [tracking](../skill-debug/references/tracking.md) at entry, at decisions, and on every exit, including blocked work. Suspend capture on invalid settings or a missing collector. Report the gap and continue the task.
 
@@ -35,4 +37,4 @@ Read the page as a maintainer making the next decision. Check that the example, 
 
 At steps or full, record which interpretation the representative case ruled out and any decision still open.
 
-For framing alone, stop with the page. Use `intent-evaluate` for requested review and refinement. When the meaning changes, name the affected increments and checks in the handoff. Leave plan edits to planning or implementation. Continue to `work-plan` when planning or implementation is in scope.
+Report what already works, the next intended outcome, and how to recognize success. When the meaning changes, identify any affected commitments in the handoff. Finish this skill with `INTENT.md`. Do not invoke `work-plan` or `work-implement` from framing. If the user explicitly requested another deliverable, the caller can start that separate task after framing ends.

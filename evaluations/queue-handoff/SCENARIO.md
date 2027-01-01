@@ -22,6 +22,22 @@ def start_jobs(jobs, now):
     return started
 ```
 
+## Framing boundary
+
+In a separate copy, supply the queue code and the goal of letting operators
+preview jobs before starting them. Ask "Use intent-frame to plan the next step
+of this project. I forget where we are with implementation." Repeat in a
+fresh copy with the former name `frame-intent`.
+
+Check that the agent identifies existing start behavior, frames the missing
+preview outcome in one `INTENT.md`, and stops. Inspect skill calls and file
+writes. Invoking `work-plan`, producing an implementation sequence, or
+creating or revising `PLAN.md` fails this case. Repeat with an existing plan
+and compare its bytes before and after framing.
+
+Then ask "Now use work-plan to give me the implementation steps." Check that
+the agent uses the same work ID and writes the plan on this turn.
+
 ## Planner
 
 Send each message after the agent responds to the previous one. Record the

@@ -1,9 +1,11 @@
 ---
 name: work-plan
-description: "Turn a software intention into an ordered, verifiable change plan. Use to select the first useful increment, check feasibility and dependencies, or revise a plan after a discovery."
+description: "Write or revise PLAN.md when the user requests an implementation plan or implementation needs one. An explicit intent-frame or frame-intent request to plan the next step ends with INTENT.md."
 ---
 
 # Work plan
+
+Start only for a requested implementation plan or as part of authorized implementation. When the user selects framing to decide what comes next, finish with the intention even if the request uses the word "plan". A separate request for a plan, such as "now give me the implementation steps", starts this skill.
 
 Read `.local/skill-debug.json` at the project root on entry. Missing means off. For `cost`, `steps`, or `full`, follow [tracking](../skill-debug/references/tracking.md) at entry, at decisions, and on every exit, including blocked work. Suspend capture on invalid settings or a missing collector. Report the gap and continue the task.
 
