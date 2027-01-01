@@ -5,15 +5,21 @@ description: "Create or change working artifacts while preserving intended behav
 
 # Implement Change
 
-Carry the intended outcome into working artifacts. Establish enough of the design to make the requested change correctly, and use implementation feedback to refine the understanding.
+Carry a need or idea through planning, implementation, and validation. For an authorized change, do the work in the project and use what the working result reveals to improve the solution. Repeat the steps as needed. A small fix can take one pass.
 
-## Locate the Change
+## Understand the Need
 
 Read the applicable project guidance and inspect the relevant artifacts, callers, contracts, and checks. Identify the behavior to change, behavior to preserve, and the boundary that owns the decision. Reuse existing context, organization, and design; surface missing decisions that would materially affect the result. Use the current request and corrections to determine what remains authorized. After an interruption, inspect actual changes; a cancelled related action stays cancelled.
 
 For continuing work, start from its actionable entry and follow the relevant model sections or contracts on demand. Required project guidance still applies; reconstructing archived conversations or loading every design document is not a prerequisite to implementation.
 
-Build a compact model of the path being changed: inputs, state, decisions, effects, and the result visible to its consumers. Trace a representative input through the proposed owners and compare dependency directions with the relevant application model. Check shared entry points, resources, and names against the application's purpose, including when only its first capability is implemented. Keep the detail local unless evidence shows that a wider change is necessary.
+Choose a concrete use that would show the user the change matters. Establish the expected result and a behavior to preserve from the request, contracts, or existing callers. Trace the input through the relevant decisions, state, and effects. Check shared entry points, resources, and names against the application's purpose, including when only its first capability is implemented.
+
+## Plan the Next Change
+
+Choose the smallest useful path through the project that can demonstrate the outcome or resolve the uncertainty that matters most. Identify what to change, what would make the approach fail, and how to check the result. For a defect, reproduce the failure when practical. For a new capability, try a representative caller or example before committing to a shared interface. Check the target environment and dependencies before relying on them.
+
+Keep planning scratchwork in the user's local work directory. Verify that any planning files are outside the repository or locally excluded and untracked. Keep them out of commits. Reuse the current entry and update the next action, open choices, and completion evidence as findings change the plan. If no suitable directory is available, plan in the conversation and continue the authorized work. A short plan can be a single sentence.
 
 ## Implement a Coherent Result
 
@@ -25,19 +31,26 @@ When implementation contradicts the design, examine whether the model, chosen st
 
 ## Refine the Working Structure
 
-Read the working draft as a maintainer before presenting it as complete. Follow the ordinary path and a consequential failure or plausible nearby change without relying on the implementation conversation. Locate the rules, explain their owners, and identify what a caller must understand. Revise places where several unrelated decisions or state transitions must be reconstructed together. Keep refinement bounded by the requested change and observable difficulty, rather than rewriting stable code to a preferred style.
+As soon as the first path works, revisit a consequential choice before building on it. Even when checks pass, ask what the working code reveals that was hard to see in the plan. Read from the caller's entry point without relying on the implementation conversation. Look for a distinction the code introduced, a rule expressed twice, or knowledge the caller must supply.
+
+* For new code, sketch a simpler way to express the same behavior. Try the same caller or example with both designs. What must the caller know, and where would a maintainer change the rule?
+* For established code, compare a similar caller with a case where the pattern differs. Trace the contracts and consequences that explain the difference. Use the precedent that fits this change.
+
+Follow a consequential failure or plausible nearby change through the draft. Revise when the comparison exposes a concrete cost, such as a caller having to reconstruct state or a maintainer having to update two independent rules together. Keep a sound choice when the alternative adds work without benefit. Scale the exercise to the change. A small edit may need only a reread of the expression and its caller.
 
 Use direct control flow and names that explain purpose. Separate knowledge that changes for different reasons; evaluate a helper or interface by the understanding it removes from its caller. Make ownership of mutable values and important lifecycle states apparent. Short files, additional layers, and formatting alone do not establish clarity. Exercise a realistic next consumer or change to expose accidental coupling without building speculative extension points.
 
 For affected asynchronous or lifecycle boundaries, follow startup, normal work, failure, and stopping through states, resources, and waiting callers. Include an alive participant making no progress when that can defeat the claimed behavior. Inspect actual call order and error paths when effects are meant to be independent. Match waiting, loss, retry, and recovery to the agreed policy; completion of an attempt need not mean its result was saved. Choose proportionate checks and rerun those affected by refinement.
 
-## Verify and Finish
+## Validate and Finish
 
-Use the project's checks and targeted observations to verify the intended behavior and significant regressions. Where a defect is involved, preserve a reproduction and demonstrate the changed result when practical. Add or update checks when they provide meaningful protection; choose verification effort according to the change's consequences.
+Return to the original use. Exercise the changed path through its normal entry point and compare the observed result with the expectation established before editing. Check significant regressions using project checks and targeted observations. For a defect, repeat the reproduction. Add or update checks when they provide meaningful protection.
+
+Use the result to decide what to do next. Fix a local defect and rerun affected checks. Replan when an assumption about feasibility or dependencies fails. If the behavior meets the specification but misses the user's purpose, revisit the interpretation and resolve consequential differences before continuing. Check the revised result against the need.
 
 Run the checks you report and distinguish observed results from expectations. Review the whole change for unintended effects, unnecessary complexity, and application fit. Check public entry points, shared resources, and operator settings for accidental first-feature or internal-tuning assumptions. Review documentation through its readers' tasks and agreed purposes; concise setup may belong in an existing overview, while progress and verification use the agreed work/evidence channel. Correct a mistake directly rather than automatically creating a permanent project rule.
 
-Update relevant maintained documentation, including factual descriptions made stale by implementation. Follow the project's practices for scaffolding, status, and evidence retention; propose missing conventions with the user instead of creating a default documentation or logging structure.
+Update maintained documentation, including factual descriptions made stale by implementation. Carry lasting contracts and rationale into the appropriate project artifacts. Close or update local work state according to the user's retention practices. Check that planning files are excluded from the deliverable.
 
 Deliver the working artifacts, explain material design changes, summarize verification and its limits, and identify any unresolved blockers. Follow the applicable review and commit arrangements: a workflow mentioning commits does not by itself identify who should make them or when. Complete the authorized implementation scope without treating separate deployment or publication as implied.
 

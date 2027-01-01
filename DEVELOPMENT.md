@@ -1,5 +1,22 @@
 # Development Flow and Skill Selection
 
+## From a Need to a Validated Change
+
+The [core process](README.md#from-an-idea-to-working-software) describes what `implement-change` does for a request to change the project. Each step answers a question that guides the next action.
+
+1. **Need or idea.** Who needs to do what? Start with a concrete use and identify what should change for that person and what must still work. If a disputed meaning would change the result, resolve it before building on it.
+2. **Plan.** What is the smallest useful result that can test the idea? Identify the affected path, the choice most likely to change the approach, and an observation that would support continuing. Use `plan-work` when the plan itself is the requested result or sequencing requires deeper work.
+3. **Implement.** Make the change through the project's normal entry points. As soon as the path works, revisit a consequential choice using the actual code. Compare how a caller would use the draft and a simpler alternative, or how two established callers handle the same rule. Refine the draft where the comparison exposes a cost.
+4. **Validate.** Try the original use and an important variation. Check the observed effect, preserved behavior, and what a maintainer must know to make a nearby change. Repair a local defect and repeat the affected checks. Replan when a dependency or assumption fails. Revisit the need when the result works as specified but fails to serve its user. Deliver when the requested outcome is supported by evidence.
+
+For example, a user wants to resume an interrupted export. Plan a small export that stops midway and specify which records should appear after resumption. Implement the path and inspect what the caller must remember. If the caller has to reconstruct the last successful write, compare that interface with one that returns the resume position. Validate by interrupting a write and resuming through the normal entry point. A duplicate record calls for a fix. A sink that cannot identify successful writes calls for a new plan.
+
+### Local planning work
+
+Keep plans, exploratory notes, and active work entries in the user's local work directory. Reuse the agreed location and check that planning files are outside the repository or locally excluded and untracked. Keep them out of commits. If no location is available, plan in the conversation and establish a local location when continuity requires a file. A short change can use a one-sentence plan.
+
+Keep the current objective, open decisions, next action, and completion evidence together. Replace superseded steps as the work develops. When the work ends, close the entry according to the user's retention arrangements. Carry lasting behavior, contracts, and rationale into the appropriate project artifacts through authorized implementation. A plan can point to those artifacts without duplicating them.
+
 ## A Model of the Work
 
 Development connects intent, models, changes, and evidence through feedback. Intent describes a desired effect. Models make the relevant understanding communicable. Changes realize decisions in artifacts and their use. Evidence examines the connection between the result and the intention.
@@ -51,7 +68,7 @@ Choose the smallest useful scope. An explicit request for implementation with su
 
 Planning organizes effort and commitments; design determines the structure and behavior of the solution. Verification assesses a claim about a result; investigation resolves a question that affects a decision. Each skill includes the local modeling and experimentation its task needs. Use another skill when its distinct result becomes useful.
 
-A working draft supplies evidence for structural refinement. Follow an ordinary path, a consequential failure, or a plausible change to examine responsibility, state ownership, and what callers must understand. Revise the structure and reconnect discoveries to the model. This applies the collection's modeling and feedback practices to code without prescribing a style, architecture, or separate phase for every edit.
+A working draft supplies evidence for structural refinement. Follow an ordinary path and a consequential failure or plausible change to examine responsibility, state ownership, and what callers must understand. Revise the structure and reconnect discoveries to the model. This applies the collection's modeling and feedback practices to code without prescribing a style, architecture, or separate phase for every edit.
 
 A handoff carries the intention, relevant model and decisions, constraints, and evidence needed by its next consumer. Preserve uncertainties that can change the next action, the action's owner and authorization, and corrections or cancellations that affect what remains to do. As decisions settle, replace superseded state and refer to authoritative contracts and retained evidence. Scale the representation to the task; existing artifacts or a concise explanation may be sufficient.
 

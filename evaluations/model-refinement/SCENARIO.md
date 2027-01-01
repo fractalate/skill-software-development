@@ -12,6 +12,11 @@ evaluated. Keep this guide, other conditions' outputs, and expected findings out
 of the performing context. Preserve the initial skill contents and project files.
 No runtime implementation, network source, or capture system is required.
 
+For both the trial and its control, copy `WORK.md` into the user's local work
+directory outside the isolated repository. Give the agent its path with the
+project inputs. Check that the handoff can be used without committing the
+work file.
+
 Use equivalent starting conditions for the baseline and candidate. Record the
 actual requests, replies, edits, and observations using the study's authorized
 mechanism. Define the comparison budget, repetition, and missing-run treatment

@@ -43,7 +43,7 @@ Keep understanding a practice, adopting a proposed convention, and carrying out 
 Before proposing a record, identify who will use it, the task it helps them perform, whose agreement it expresses, and how long it needs to remain useful. Choose its location from that purpose and existing arrangements:
 
 * Product documentation explains capabilities, behavior, and setup in their actual state; proposed behavior remains identifiable as proposed.
-* Current work and handoffs retain the participant's objective, unresolved decisions, and next action only while needed, distinct from the software's lasting intent. Establish how the intended participant finds and resumes that work.
+* Plans and current work retain the participant's objective, unresolved decisions, and next action only while needed. Identify the user's local work directory and how the participant resumes work from it. Check that planning files are outside the repository or locally excluded and untracked. If a location is needed, propose one suited to the user's environment. A handoff can communicate the next action directly to its recipient.
 * Lasting models and rationale preserve understanding needed to use or change the system.
 * Contribution guidance helps people propose, validate, and submit changes, using the project's contribution process.
 * Agent guidance instructs agents and directs them to applicable shared norms and individual agreements.

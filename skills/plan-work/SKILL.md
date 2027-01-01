@@ -5,7 +5,13 @@ description: "Organize work into achievable outcomes, dependencies, and evidence
 
 # Plan Work
 
-Produce a plan that connects intended outcomes to feasible commitments and learning. Choose the level of detail needed for the next decisions, and retain relevant constraints from the surrounding work.
+Produce a plan that connects intended outcomes to feasible commitments and learning. Choose the level of detail needed for the next decisions, and retain relevant constraints from the surrounding work. When the requested result is a change to the project, use the plan to guide implementation and validation.
+
+## Keep Planning Local
+
+Treat plans, working sketches, and current task state as scratchwork. Reuse the user's local work directory and check that planning files are outside the repository or locally excluded and untracked. Keep them out of commits. If the location is missing or tracked, plan in the conversation and establish a suitable local location when a file is needed for continuation. Leave existing tracked files and shared ignore rules alone.
+
+Keep project changes distinct from planning. A plan can identify a necessary revision to a lasting model, contract, or other project artifact. Carry that revision into the project as authorized implementation work.
 
 ## Model the Work
 
@@ -23,7 +29,7 @@ Explain why a proposed first outcome advances the user's current goal and which 
 
 Before sequencing dependent implementation, walk a representative outcome and a consequential constraint through the existing application or feature model. Include a known variation from the intended scope when it could invalidate a shared assumption. Check whether responsibilities, contracts, state, and resources can support the behavior in the target context. Distinguish an implementer-owned choice from a contradiction or missing concept that makes the proposed work impractical. Use a bounded probe when feasibility cannot be judged from available evidence; state the observation that would change the judgment.
 
-When a mismatch invalidates the plan, make model revision the next outcome instead of planning around the contradiction. Explain what the current model cannot support, the evidence or unresolved assumption, and the smallest concepts or boundaries needing reconsideration. Propose the revision and its scope through the project's decision process. Revise the authoritative model when that work is authorized; otherwise deliver the blocking question and proposed revision work. A planning request does not silently authorize changing agreed behavior.
+When a mismatch invalidates the plan, make model revision the next outcome instead of planning around the contradiction. Explain what the current model cannot support, the evidence or unresolved assumption, and the smallest concepts or boundaries needing reconsideration. Propose the revision and its scope through the project's decision process. If revision is authorized, carry it out as a project change and resume planning from the revised model. Otherwise deliver the blocking question and proposed revision work.
 
 Recheck affected dependencies, increment boundaries, and completion evidence as the model changes. Preserve the intended outcome and identify any approved change to it. Intent, design, plans, and implementation can develop together; block the commitment that depends on a missing answer while useful independent work or an authorized experiment continues. Resume dependent work once the model supports that bounded step. Model revision is part of the feedback path, not a required phase for every plan.
 
@@ -41,7 +47,7 @@ Check the plan against dependencies, resource limits, and a plausible adverse re
 
 ## Deliver
 
-Present the sequence or dependency model, the next actionable unit, significant assumptions, and evidence needed at decision points. Explain tradeoffs that affect the requested commitment. Use the project's planning, status, and evidence mechanisms. Where these are missing, propose a lightweight approach with the user. Follow the project's update and retention practices; the skill requires no particular tracker, document, or history format. Stop at the planning scope requested; implementation can proceed when it is also authorized.
+Present the sequence or dependency model, the next actionable unit, significant assumptions, and evidence needed at decision points. Explain tradeoffs that affect the requested commitment. Use the user's local work arrangements and the agreed evidence mechanism. Stop at the planning scope requested. When implementation is also authorized, continue with the next actionable unit.
 
 Reconcile the objective, current outcome, next action, and completion evidence as decisions, evidence, or scope change. Judge completion against the work currently authorized, and close or replace its active entry through the project's conventions when that outcome is achieved. Keep proposed follow-on work identifiable as such where its status affects continuation. Replace settled questions and superseded constraints across the affected plan, referring to authoritative model contracts and retained evidence rather than accumulating competing copies or review history. State whether the next action is authorized, proposed, or blocked only where that distinction affects continuation; settled preferences and routine choices need no renewed approval.
 

@@ -1,12 +1,29 @@
 # Skills for Software Development
 
-This collection of agent skills is for making software and its underlying problems easier to think about. It emphasizes useful models, established practices, and deliberate experimentation to improve the skills.
+This collection helps people and agents build and change software that serves its users and is understandable to the people who maintain it.
 
-The aim is to carry an intention from discussion into working software while preserving the meaning behind decisions.
+We use models to clarify what the software should do and how it should work. We examine the code we write and how it behaves in use to discover what we misunderstood and where a simpler design would serve better.
 
-The skills apply across levels of abstraction, with their use guided by intent and context.
+We draw on established engineering practices and test whether our methods improve the software and the work of developing it.
 
 The skill set and methodology are exploratory candidates for joint review and practical trials.
+
+## From an Idea to Working Software
+
+```mermaid
+flowchart LR
+    N["Need or idea"] --> P["Plan the next change"]
+    P --> I["Implement and refine"]
+    I --> V["Validate against the need"]
+    V -->|Code needs work| I
+    V -->|Plan needs work| P
+    V -->|Rethink the goal| N
+    V -->|Goal met| D["Deliver"]
+```
+
+For a requested change, [implement-change](skills/implement-change/SKILL.md) carries the work through this loop. It plans the next useful step, changes the project, compares the first working draft with a plausible alternative, and checks the result against the original need. [Development flow](DEVELOPMENT.md) explains the decisions at each step.
+
+Plans are scratchwork. Keep planning files in the user's local work directory, outside version control. The project carries the code, checks, and explanations that people need to use and maintain the software.
 
 ## Skills
 
@@ -16,7 +33,7 @@ Choose a skill by the decision or result needed, the current level of abstractio
 | --- | --- | --- |
 | [Orient to a project](skills/orient-project/SKILL.md) | When establishing project context or controlling session-evidence collection | Shared context and working agreements, or verified capture/control status within the request |
 | [Frame intent](skills/frame-intent/SKILL.md) | When direction, meaning, or agreement is unclear, including when existing goals change | An intention, shared model, constraints, and recognizable success criteria |
-| [Plan work](skills/plan-work/SKILL.md) | When choosing scope, sequencing effort, or revising commitments | Achievable outcomes connected by dependencies and evidence checkpoints |
+| [Plan work](skills/plan-work/SKILL.md) | When choosing scope, sequencing effort, or revising commitments | A local plan for the next useful outcome and how to check it |
 | [Design a change](skills/design-change/SKILL.md) | When structure, behavior, or contracts need to be chosen or refined | A model and rationale precise enough for the next decision or implementation |
 | [Implement a change](skills/implement-change/SKILL.md) | When a requested result requires creating or changing working artifacts | A coherent implementation with relevant verification |
 | [Verify an outcome](skills/verify-outcome/SKILL.md) | When deciding whether a result meets requirements and serves its purpose | Evidence, findings, and a bounded judgment |
