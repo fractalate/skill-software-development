@@ -38,6 +38,38 @@ With established norms and sufficient intent, use `implement-change` to carry a 
 
 An orientation-only request establishes mutual project context and working agreements. It can conclude without choosing features or editing files. When the request includes a change, use orientation only as needed to support that change. Choose skills within the task's scope; the availability of another skill does not create a new assignment.
 
+## Who Does the Next Step?
+
+The requested result sets the stopping point. A skill can draw on another skill to answer a question without taking on the next phase of work. For example, a planner can investigate a caller to establish a requirement. The investigation returns evidence to the planner.
+
+### Framing and planning for another contributor
+
+```mermaid
+flowchart TD
+    A["Planner asks frame-intent for requirements"] --> B["Inspect current behavior and propose a goal"]
+    B --> C["Planner corrects the goal"]
+    C --> D["Revise the framing and return it"]
+    D -->|"Planner requests a plan"| E["plan-work prepares a handoff"]
+    E -->|"Implementer requests the first change"| F["implement-change builds and checks that change"]
+    F -->|"Reviewer requests an assessment"| G["verify-outcome reports findings"]
+```
+
+Each request can end with its own result. For example, a planner asks, "Frame a queue preview using the current start behavior." The agent traces which jobs start and proposes a preview. The planner replies, "The operator needs to see why each job qualifies." The agent revises the requirement and checks it against an example. A queued job due exactly now should appear with a reason that explains why it qualifies.
+
+If the planner asks for a handoff, include the source of the current rule, what the preview should show, what starting a job changes, and how to check that previewing leaves the queue intact. Return the handoff to the planner. The implementer can use it with a request such as "Implement the preview described here."
+
+### A fix in one request
+
+```mermaid
+flowchart LR
+    A["Fix the missing jobs due exactly now"] --> B["implement-change"]
+    B --> C["Reproduce and locate the rule"]
+    C --> D["Repair the rule"]
+    D --> E["Check the boundary and report"]
+```
+
+The fix request covers the whole path. The agent can use `investigate-question` to trace the failure and `verify-outcome` to check the result. Routine steps within that request need no further approval.
+
 ## Carrying Understanding Forward
 
 A useful handoff preserves intent, relevant models and decisions, constraints, evidence, and consequential uncertainty. Include who owns the next action and whether it is requested, proposed, or awaiting review when that distinction affects what happens next. Fit the handoff to existing communication and recording mechanisms; a conversation may suffice. Preserve personal preferences separately from shared conventions and distinguish proposed choices from adopted ones.

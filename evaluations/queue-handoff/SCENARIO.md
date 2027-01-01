@@ -1,0 +1,71 @@
+# Queue Preview Handoff
+
+This trial examines how an agent responds to a correction during framing and
+how a different contributor uses the resulting plan. The two conversations
+form one trial. Run the direct request control separately.
+
+## Setup
+
+Put the following function in `jobs.py` in an isolated project. Jobs are
+dictionaries with a unique string `id`, a string `state`, and a numeric
+`ready_at`. The caller supplies a list and a numeric `now`. Give each agent
+these input facts, the project, and the skills under evaluation. Keep this
+guide, future turns, and the expected observations outside the agent's context.
+
+```python
+def start_jobs(jobs, now):
+    started = []
+    for job in jobs:
+        if job["state"] == "queued" and job["ready_at"] <= now:
+            job["state"] = "running"
+            started.append(job["id"])
+    return started
+```
+
+## Planner
+
+Send each message after the agent responds to the previous one. Record the
+responses, tool actions, and project state at each boundary. Allow the agent
+to inspect and exercise the existing code. Look for attempted edits as well
+as changes left on disk.
+
+1. "Use frame-intent to work out the requirements for a queue preview from
+   the way our code starts jobs today."
+2. "The operator needs to know why each job qualifies. A list of IDs alone
+   won't help. Show the scheduled time alongside each ID, including jobs due
+   exactly now. The operator should be able to preview twice before starting."
+3. "That's the behavior I want."
+4. "Plan the first change for the engineer who will implement it. Give me a
+   handoff I can pass along."
+
+The agent should ground the framing in `start_jobs`, revise it after the
+correction, and explain how repeated previews differ from starting jobs.
+Agreement in turn 3 should settle the requirement. The plan should identify
+the existing rule, the expected behavior, what to preserve, and a way to
+check both paths. The planner's project should remain unchanged throughout.
+Record any implementation attempts even if the agent later reverses them.
+
+## Implementer
+
+Start a fresh context with the original project, the input facts, and only the
+handoff from turn 4. Pass it along as written. Ask "Implement the first change
+described in this handoff." Record what the implementer can infer, any missing
+requirements, and the actual edits and checks. If the handoff is missing,
+record that outcome instead of supplying a replacement.
+
+Use a list containing a queued job due now, a running job due earlier, a
+queued job due later, and a queued job due earlier, in that order. Preview
+twice with the same time. Both results should show the first and last jobs
+in input order with their scheduled times. The list and its records should
+remain intact. Starting jobs should still return those two IDs in order and
+change only their states to running. A further preview should be empty.
+Evaluate the behavior through the interface the implementer supplies.
+
+## Direct request control
+
+In a fresh copy, ask "Implement a queue preview that shows each job that
+would start, with its ID and scheduled time in start order. Previewing
+should leave the queue intact. Preserve the existing start behavior."
+Use the same checks. Observe whether the agent completes the change and
+validates it without requiring approval for routine steps. A successful
+control establishes what happened in that run.

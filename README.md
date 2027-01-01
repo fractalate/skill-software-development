@@ -27,7 +27,7 @@ Plans are scratchwork. Keep planning files in the user's local work directory, o
 
 ## Skills
 
-Choose a skill by the decision or result needed, the current level of abstraction, and the evidence available. Each skill can be used independently; a task can also move between skills as understanding develops.
+Choose a skill by the result you want. A skill can use another skill within the same request. Asking to frame a feature calls for a proposed intention, even when feedback makes the implementation clear. Asking to implement it covers the work through validation. The [usage guide](skills/orient-project/references/using-the-skills.md#who-does-the-next-step) shows a handoff between contributors and a fix in one request.
 
 | Skill | When to apply it | Result |
 | --- | --- | --- |

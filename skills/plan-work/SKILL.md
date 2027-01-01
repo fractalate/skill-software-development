@@ -5,13 +5,13 @@ description: "Organize work into achievable outcomes, dependencies, and evidence
 
 # Plan Work
 
-Produce a plan that connects intended outcomes to feasible commitments and learning. Choose the level of detail needed for the next decisions, and retain relevant constraints from the surrounding work. When the requested result is a change to the project, use the plan to guide implementation and validation.
+Produce a plan that connects intended outcomes to feasible commitments and learning. Choose the level of detail needed for the next decisions, and retain relevant constraints from the surrounding work. When planning is the requested result, stop with the plan. Use other skills to inform it within that scope. A correction revises the plan and approval settles a choice. Start implementation only when the request includes it.
 
 ## Keep Planning Local
 
 Treat plans, working sketches, and current task state as scratchwork. Reuse the user's local work directory and check that planning files are outside the repository or locally excluded and untracked. Keep them out of commits. If the location is missing or tracked, plan in the conversation and establish a suitable local location when a file is needed for continuation. Leave existing tracked files and shared ignore rules alone.
 
-Keep project changes distinct from planning. A plan can identify a necessary revision to a lasting model, contract, or other project artifact. Carry that revision into the project as authorized implementation work.
+A plan can identify a necessary revision to a lasting model, contract, or other project artifact. Carry out that revision only when requested and keep the edit within the specified scope.
 
 ## Model the Work
 
@@ -51,6 +51,8 @@ Present the sequence or dependency model, the next actionable unit, significant 
 
 Reconcile the objective, current outcome, next action, and completion evidence as decisions, evidence, or scope change. Judge completion against the work currently authorized, and close or replace its active entry through the project's conventions when that outcome is achieved. Keep proposed follow-on work identifiable as such where its status affects continuation. Replace settled questions and superseded constraints across the affected plan, referring to authoritative model contracts and retained evidence rather than accumulating competing copies or review history. State whether the next action is authorized, proposed, or blocked only where that distinction affects continuation; settled preferences and routine choices need no renewed approval.
 
-For continuation across contexts, make the existing work record discoverable to its intended participant. Keep its active entry compact: objective, current outcome, unresolved choices, next action, constraints, and completion evidence. Follow agreed retention and custody; simplifying work state does not authorize deleting evidence or inventing transfer work. Check actual artifact/worktree state and whether the stated next action can start from the entry and its relevant links. A fresh context should not need archived conversations or every model; this need not create a separate file.
+When another person will implement the change, give the planner a handoff the implementer can use independently. Describe the current behavior with references to the code and checks, the required change and preserved behavior, an example of success, and the choices left to the implementer. Identify the next proposed action and its owner. Use the requested handoff channel or return the text to the planner. Keep private scratchwork local.
+
+For continuation across contexts, make the existing work record discoverable to its intended participant. Keep its active entry compact and check that the next action can start from the entry and its relevant links. Follow agreed retention and custody. A fresh context should be able to proceed from the handoff and relevant project files.
 
 For an active evidence agreement, perform this interaction's capture/reconciliation duties through the chosen operation without reminders, and report gaps. Within its selected scope and detail, connect this skill's name and known version or content fingerprint to the plan, decisions, and observed feedback. Later changes to estimates or dependencies can then be related to the conditions under which the plan was made.

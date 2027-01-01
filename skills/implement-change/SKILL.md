@@ -7,6 +7,8 @@ description: "Create or change working artifacts while preserving intended behav
 
 Carry a need or idea through planning, implementation, and validation. For an authorized change, do the work in the project and use what the working result reveals to improve the solution. Repeat the steps as needed. A small fix can take one pass.
 
+Check what the user asked you to implement. A plan, approved requirement, or handoff supplies context for that work. If the active request is to frame, plan, design, or review, use implementation knowledge to support that result and leave the project unchanged unless a specific edit is requested. When the user requests implementation, complete the requested change and its checks without pausing for routine phase approvals. Stop at the requested increment.
+
 ## Understand the Need
 
 Read the applicable project guidance and inspect the relevant artifacts, callers, contracts, and checks. Identify the behavior to change, behavior to preserve, and the boundary that owns the decision. Reuse existing context, organization, and design; surface missing decisions that would materially affect the result. Use the current request and corrections to determine what remains authorized. After an interruption, inspect actual changes; a cancelled related action stays cancelled.

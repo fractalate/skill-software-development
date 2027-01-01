@@ -7,6 +7,8 @@ description: "Resolve a consequential uncertainty through evidence and focused e
 
 Answer a question well enough to support the decision it affects. Choose the scope and abstraction level from that decision, and bound the investigation by the value of further information.
 
+When supporting another task, keep probes within its scope. For framing or planning, inspect the existing behavior or use an isolated example. Return the evidence to the requesting task. A diagnosis can support a proposed fix. Apply it only when the request includes repair.
+
 ## Frame the Question
 
 Identify the observation or uncertainty, the intended behavior, and the next decision. Explain what proceeding with a wrong answer could cost and what further evidence could change. Gather existing evidence before proposing causes. Distinguish facts from reports, interpretations, and assumptions. An unresolved user preference needs discussion; an empirical uncertainty needs evidence. Establish the meaning of the required behavior before asking whether an existing mechanism can realize it.

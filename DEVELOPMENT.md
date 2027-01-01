@@ -64,13 +64,13 @@ Use the [skill catalog](README.md#skills) to identify the immediate result neede
 
 Framing and planning establish direction and commitments. Design develops the structure, behavior, and contracts that a decision requires. Implementation realizes the change. Verification examines what the result establishes, and release carries a prepared result into use. Investigation can resolve a consequential question wherever it arises. Method improvement evaluates how the work is done.
 
-Choose the smallest useful scope. An explicit request for implementation with sufficient context can begin with implementation. A request for a design can end with a design. Move between skills when findings require a different kind of work, while respecting the authorized task.
+The requested result determines where the agent stops. A skill can use another skill to answer a question within that request. Feedback can change the requirements while the assignment remains framing or planning. A request to implement a change covers the necessary planning, edits, and checks. The [sample flows](skills/orient-project/references/using-the-skills.md#who-does-the-next-step) illustrate both cases.
 
 Planning organizes effort and commitments; design determines the structure and behavior of the solution. Verification assesses a claim about a result; investigation resolves a question that affects a decision. Each skill includes the local modeling and experimentation its task needs. Use another skill when its distinct result becomes useful.
 
 A working draft supplies evidence for structural refinement. Follow an ordinary path and a consequential failure or plausible change to examine responsibility, state ownership, and what callers must understand. Revise the structure and reconnect discoveries to the model. This applies the collection's modeling and feedback practices to code without prescribing a style, architecture, or separate phase for every edit.
 
-A handoff carries the intention, relevant model and decisions, constraints, and evidence needed by its next consumer. Preserve uncertainties that can change the next action, the action's owner and authorization, and corrections or cancellations that affect what remains to do. As decisions settle, replace superseded state and refer to authoritative contracts and retained evidence. Scale the representation to the task; existing artifacts or a concise explanation may be sufficient.
+A handoff carries the intention, relevant model and decisions, constraints, and evidence needed by its next consumer. A planner can trace current behavior through the code and give another contributor the requirements, examples, and checks needed to implement a change. Identify who owns the next action and which choices remain open. The handoff supplies context for that person's assignment. Keep personal planning notes local and refer to authoritative contracts and retained evidence.
 
 ## Modeling and Experimentation Within Skills
 
