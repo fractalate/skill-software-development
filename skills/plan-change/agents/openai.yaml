@@ -1,4 +1,0 @@
-interface:
-  display_name: "Plan Change"
-  short_description: "Sequence a change around outcomes and checks"
-  default_prompt: "Use $plan-change to plan the next verifiable increment for this intention."

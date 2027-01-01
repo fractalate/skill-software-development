@@ -6,8 +6,8 @@ These skills turn a software need into a testable intention, a plan for a bounde
 | --- | --- | --- |
 | [intent-frame](skills/intent-frame/SKILL.md) | Clarify a feature, defect, or change of direction | One page in INTENT.md |
 | [intent-evaluate](skills/intent-evaluate/SKILL.md) | Test the meaning of an intention and refine it with evidence | A revised INTENT.md and explicit open decisions |
-| [plan-change](skills/plan-change/SKILL.md) | Choose a feasible increment and its checks | A runnable next step in PLAN.md |
-| [implement-change](skills/implement-change/SKILL.md) | Carry out the requested change | Working artifacts and observed verification results |
+| [work-plan](skills/work-plan/SKILL.md) | Choose a feasible increment and its checks | A runnable next step in PLAN.md |
+| [work-implement](skills/work-implement/SKILL.md) | Carry out the requested change | Working artifacts and observed verification results |
 | [skill-debug](skills/skill-debug/SKILL.md) | Control or inspect local experimental tracking | Settings and a coverage report |
 | [skill-debug-evaluate](skills/skill-debug-evaluate/SKILL.md) | Study a skill's contribution in this collection | A private assessment and a candidate experiment |
 

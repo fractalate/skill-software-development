@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work Plan"
+  short_description: "Sequence a change around outcomes and checks"
+  default_prompt: "Use $work-plan to plan the next verifiable increment for this intention."

@@ -1,9 +1,9 @@
 ---
-name: plan-change
+name: work-plan
 description: "Turn a software intention into an ordered, verifiable change plan. Use to select the first useful increment, check feasibility and dependencies, or revise a plan after a discovery."
 ---
 
-# Plan change
+# Work plan
 
 Read `.local/skill-debug.json` at the project root on entry. Missing means off. For `cost`, `steps`, or `full`, follow [tracking](../skill-debug/references/tracking.md) at entry, at decisions, and on every exit, including blocked work. Suspend capture on invalid settings or a missing collector. Report the gap and continue the task.
 
@@ -51,6 +51,6 @@ Check that the next increment can start with available resources. Walk through a
 
 At steps or full, record the constraint that shaped the next increment and the observation that would redirect it.
 
-Report both file paths, the next outcome, and the expected check. If no increment is actionable, give the blocking decision and evidence needed. Stop for a planning request. When implementation is requested, continue with `implement-change` using the same work ID.
+Report both file paths, the next outcome, and the expected check. If no increment is actionable, give the blocking decision and evidence needed. Stop for a planning request. When implementation is requested, continue with `work-implement` using the same work ID.
 
 The feasibility walk follows Abby Covert's comparison of current and intended conditions. The integrated path and disposable probe apply the tracer bullets and prototypes in Thomas and Hunt's [*The Pragmatic Programmer*](https://www.informit.com/store/pragmatic-programmer-your-journey-to-mastery-20th-anniversary-9780135957059). The comparison of caller knowledge applies John Ousterhout's [*A Philosophy of Software Design*](https://web.stanford.edu/~ouster/cgi-bin/book.php).

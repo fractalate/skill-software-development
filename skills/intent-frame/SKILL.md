@@ -35,4 +35,4 @@ Read the page as a maintainer making the next decision. Check that the example, 
 
 At steps or full, record which interpretation the representative case ruled out and any decision still open.
 
-For framing alone, stop with the page. Use `intent-evaluate` for requested review and refinement. When the meaning changes, name the affected increments and checks in the handoff. Leave plan edits to planning or implementation. Continue to `plan-change` when planning or implementation is in scope.
+For framing alone, stop with the page. Use `intent-evaluate` for requested review and refinement. When the meaning changes, name the affected increments and checks in the handoff. Leave plan edits to planning or implementation. Continue to `work-plan` when planning or implementation is in scope.

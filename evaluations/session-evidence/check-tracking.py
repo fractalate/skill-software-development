@@ -62,16 +62,16 @@ class Tracking(unittest.TestCase):
         self.record(19, 24)
         self.snapshot(4)
         self.enable("full", 24)
-        self.record(24, 29, "plan-change", "start", "--shared")
+        self.record(24, 29, "work-plan", "start", "--shared")
         self.snapshot(5)
         self.enable("cost", 29)
-        self.record(29, 35, "implement-change", "start")
+        self.record(29, 35, "work-implement", "start")
         self.snapshot(6)
-        self.record(33, 37, "implement-change", "finish")
+        self.record(33, 37, "work-implement", "finish")
         events = self.events()
         self.assertEqual([e["skill"] for e in events],
-                         ["intent-frame", "intent-frame", "intent-frame", "plan-change",
-                          "implement-change", "implement-change"])
+                         ["intent-frame", "intent-frame", "intent-frame", "work-plan",
+                          "work-implement", "work-implement"])
         self.assertTrue(events[3]["shared"])
         rows = [r for event in events for r in event["records"]]
         self.assertEqual([r["ordinal"] for r in rows],
@@ -137,7 +137,7 @@ class Tracking(unittest.TestCase):
         other.mkdir()
         (self.root / ".local/debug").symlink_to(other)
         with self.assertRaises(subprocess.CalledProcessError):
-            self.call("record", "plan-change", "--session", SESSION, "--run", "plan-1",
+            self.call("record", "work-plan", "--session", SESSION, "--run", "plan-1",
                       "--phase", "start")
         self.assertEqual(list(other.iterdir()), [])
 

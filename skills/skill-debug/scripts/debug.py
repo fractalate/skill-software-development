@@ -15,7 +15,7 @@ import tempfile
 LOCAL = Path(".local")
 SETTINGS = LOCAL / "skill-debug.json"
 LEVELS = ("off", "cost", "steps", "full")
-SKILLS = ("intent-frame", "intent-evaluate", "plan-change", "implement-change",
+SKILLS = ("intent-frame", "intent-evaluate", "work-plan", "work-implement",
           "skill-debug", "skill-debug-evaluate")
 
 

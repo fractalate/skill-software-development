@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work Implement"
+  short_description: "Build, refine, and verify a software change"
+  default_prompt: "Use $work-implement to carry out the requested change and verify it through its normal entry point."
