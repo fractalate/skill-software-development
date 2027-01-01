@@ -42,6 +42,10 @@ Use `skill-debug-evaluate` in this repository with the selected logs and, when a
 
 ## Installation
 
+From a checkout, run `python3 scripts/install.py` to install the collection in `$CODEX_HOME/skills` (default `~/.codex/skills`). Use `--dest PATH` for a different skills directory. The installer can record existing copies that match the checkout. Use `--update` to replace a verified installation and `--verify` to check the installed files against the record.
+
+The installer writes `.skill-software-development-installation.json` beside the skill directories. It records the source, full base commit, local modification status, installed paths, and SHA-256 fingerprints. Updates preserve earlier records in `history`. For a source without Git history, the commit and modification status are null.
+
 Install the skill directories with the host's supported mechanism, preserving relative paths and bundled resources. The optional `agents/openai.yaml` files supply discovery metadata. Install the four development skills together for the full workflow. Include `skill-debug` for the shared storage procedure and tracking. Use `skill-debug-evaluate` in this collection when studying authorized records. The root guides and synthetic exercises under `evaluations/` are maintainer resources.
 
 ### Installation Provenance
