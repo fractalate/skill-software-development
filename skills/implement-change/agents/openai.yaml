@@ -1,3 +1,4 @@
 interface:
-  display_name: "Implement a Change"
-  short_description: "Carry intent and design into working artifacts"
+  display_name: "Implement Change"
+  short_description: "Build, refine, and verify a software change"
+  default_prompt: "Use $implement-change to carry out the requested change and verify it through its normal entry point."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate Intent"
+  short_description: "Test and refine a one-page software intention"
+  default_prompt: "Use $intent-evaluate to test this work item's INTENT.md against a concrete case and refine it."

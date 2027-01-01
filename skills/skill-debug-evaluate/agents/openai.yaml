@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate Skill Use"
+  short_description: "Study skill logs and propose focused improvements"
+  default_prompt: "Use $skill-debug-evaluate to assess the supplied logs and project snapshot for evidence of a workflow improvement."

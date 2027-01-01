@@ -1,55 +1,48 @@
 # Skills for Software Development
 
-This collection helps people and agents build and change software that serves its users and is understandable to the people who maintain it.
+These skills turn a software need into a testable intention, a plan for a bounded change, and working software. Each step leaves the next contributor enough context to check the decision against the user's purpose.
 
-We use models to clarify what the software should do and how it should work. We examine the code we write and how it behaves in use to discover what we misunderstood and where a simpler design would serve better.
+| Skill | Use it to | Result |
+| --- | --- | --- |
+| [intent-frame](skills/intent-frame/SKILL.md) | Clarify a feature, defect, or change of direction | One page in INTENT.md |
+| [intent-evaluate](skills/intent-evaluate/SKILL.md) | Test the meaning of an intention and refine it with evidence | A revised INTENT.md and explicit open decisions |
+| [plan-change](skills/plan-change/SKILL.md) | Choose a feasible increment and its checks | A runnable next step in PLAN.md |
+| [implement-change](skills/implement-change/SKILL.md) | Carry out the requested change | Working artifacts and observed verification results |
+| [skill-debug](skills/skill-debug/SKILL.md) | Control or inspect local experimental tracking | Settings and a coverage report |
+| [skill-debug-evaluate](skills/skill-debug-evaluate/SKILL.md) | Study a skill's contribution in this collection | A private assessment and a candidate experiment |
 
-We draw on established engineering practices and test whether our methods improve the software and the work of developing it.
+## Working in a project
 
-The skill set and methodology are exploratory candidates for joint review and practical trials.
+Use the project root as the base for `.local/`. For example, a queue preview has its own directory.
 
-## From an Idea to Working Software
-
-```mermaid
-flowchart LR
-    N["Need or idea"] --> P["Plan the next change"]
-    P --> I["Implement and refine"]
-    I --> V["Validate against the need"]
-    V -->|Code needs work| I
-    V -->|Plan needs work| P
-    V -->|Rethink the goal| N
-    V -->|Goal met| D["Deliver"]
+```text
+.local/
+  work/
+    queue-preview/
+      INTENT.md
+      PLAN.md
+  skill-debug.json
+  debug/
+    queue-preview/
+      session-a/
+        events.json
 ```
 
-For a requested change, [implement-change](skills/implement-change/SKILL.md) carries the work through this loop. It plans the next useful step, changes the project, compares the first working draft with a plausible alternative, and checks the result against the original need. [Development flow](DEVELOPMENT.md) explains the decisions at each step.
+Use the same work ID across conversations and skills. A request to frame, evaluate, or plan ends at that deliverable. A request to implement includes the preparation and checks needed to finish the authorized scope. A direct fix can take one pass. When a check reveals a mistaken assumption, revise the affected decision and continue from there.
 
-Plans are scratchwork. Keep planning files in the user's local work directory, outside version control. The project carries the code, checks, and explanations that people need to use and maintain the software.
+See [Development flow](DEVELOPMENT.md) for the file formats and handoffs, and [Evaluation](EVALUATION.md) for maintainer trials. Tracking is opt-in. Each skill reads the local setting at entry. Missing settings mean off.
 
-## Skills
+## Tracking skill use
 
-Choose a skill by the result you want. A skill can use another skill within the same request. Asking to frame a feature calls for a proposed intention, even when feedback makes the implementation clear. Asking to implement it covers the work through validation. The [usage guide](skills/orient-project/references/using-the-skills.md#who-does-the-next-step) shows a handoff between contributors and a fix in one request.
+Ask `skill-debug` to set the level for this checkout. Use `cost` for native token usage, `steps` to add decisions and checks, or `full` to include public messages and tool exchanges. Use `off` to stop new collection. These levels retain skill and run identifiers for attribution when enabled.
 
-| Skill | When to apply it | Result |
-| --- | --- | --- |
-| [Orient to a project](skills/orient-project/SKILL.md) | When establishing project context or controlling session-evidence collection | Shared context and working agreements, or verified capture/control status within the request |
-| [Frame intent](skills/frame-intent/SKILL.md) | When direction, meaning, or agreement is unclear, including when existing goals change | An intention, shared model, constraints, and recognizable success criteria |
-| [Plan work](skills/plan-work/SKILL.md) | When choosing scope, sequencing effort, or revising commitments | A local plan for the next useful outcome and how to check it |
-| [Design a change](skills/design-change/SKILL.md) | When structure, behavior, or contracts need to be chosen or refined | A model and rationale precise enough for the next decision or implementation |
-| [Implement a change](skills/implement-change/SKILL.md) | When a requested result requires creating or changing working artifacts | A coherent implementation with relevant verification |
-| [Verify an outcome](skills/verify-outcome/SKILL.md) | When deciding whether a result meets requirements and serves its purpose | Evidence, findings, and a bounded judgment |
-| [Investigate a question](skills/investigate-question/SKILL.md) | When uncertainty or unexplained behavior blocks a decision | A supported answer, remaining uncertainty, and an actionable conclusion |
-| [Release a change](skills/release-change/SKILL.md) | When carrying a prepared result into use | A verified transition or a prepared action ready for required authorization |
-| [Improve a method](skills/improve-method/SKILL.md) | When studying evidence from use or deciding whether to change a practice or skill | Findings, candidate improvements, or an evidence-based adoption decision |
+The foreground collector uses Python 3.8+ on POSIX. Token usage and transcripts require an authorized export for the named session. See the [source and checkpoint format](skills/skill-debug/references/tracking.md). Without an export, the skill records the available markers and reports missing data. For work without an ID, use the `sessions` directory in place of the work ID.
 
-[Development flow](DEVELOPMENT.md) explains how phase and abstraction guide skill selection. [Evaluation](EVALUATION.md) describes maintainer trials: the files under `evaluations/` supply test tasks and synthetic inputs, and evaluators examine the resulting behavior and artifacts. Those files are not used by installed skills during ordinary work. Each directory under `skills/` contains a self-contained `SKILL.md` and any bundled resources it needs.
+Use `skill-debug-evaluate` in this repository with the selected logs and, when available, a copy of the project. Keep its assessment in `.local/studies/<study-id>/ASSESSMENT.md`.
 
-The project sets the organizational context for skill use. Orientation develops mutual understanding between agents and programmers, discovers existing norms, and helps establish missing ones with the user. Shared conventions and individual preferences can have different scopes. Skills offer suggestions and adapt to those choices. This repository's own layout and maintenance practices apply to developing the collection here.
+## Installation
 
-## Using the Skills in a Project
-
-Install selected skill directories using the target agent host's supported installation and activation mechanism. Preserve `SKILL.md` and its bundled references, scripts, and assets with their relative paths intact. The collection prescribes no host directory, invocation syntax, tool API, or session-history format. Host-specific integration belongs outside the shared operating instructions.
-
-The `agents/openai.yaml` files are optional host metadata containing display/discovery information. They are not required instructions or dependencies; other hosts can ignore or omit them. The installed file inventory identifies what was copied. Do not install `evaluations/` or this repository's root maintenance documents as runtime dependencies; the skills' required supporting guidance travels inside their directories.
+Install the skill directories with the host's supported mechanism, preserving relative paths and bundled resources. The optional `agents/openai.yaml` files supply discovery metadata. Install the four development skills together for the full workflow. Include `skill-debug` for the shared storage procedure and tracking. Use `skill-debug-evaluate` in this collection when studying authorized records. The root guides and synthetic exercises under `evaluations/` are maintainer resources.
 
 ### Installation Provenance
 
@@ -58,18 +51,6 @@ Every installation or update records the source repository, full resolved Git co
 Verify that the copied skill contents match the recorded revision. If installing modified working files, record the base commit, mark the installation as locally modified, and retain content fingerprints or the patch needed to identify the installed variant. When a source cannot be traced to a commit, report that limitation and preserve content fingerprints rather than inventing a revision. Updates replace the current installation identity while retaining earlier identities wherever evidence or dependency history refers to them.
 
 These requirements apply to whoever performs installation, including an agent or external installer. They do not require a particular installation tool. Installation supplies instructions and resources; evidence collection uses the mechanisms established with the project.
-
-### Continuing Work
-
-Begin with `orient-project` when project context or working norms need establishing. Its bundled [usage guide](skills/orient-project/references/using-the-skills.md) explains selection and handoffs. With established norms and sufficient intent, use `implement-change` directly for a feature. Use `design-change` first when a design decision needs discussion before implementation.
-
-An orientation-only request concludes with shared context and working agreements; proposed changes remain proposals until adopted and requested for execution. A request that also includes implementation can continue within that scope. Orientation makes the diagnostic level explicit, reusing adequate choices or discussing no additional capture, lightweight metrics, selected/sampled detail, and fuller capture with their costs. Collection respects requester scope and applicable committed repository rules; shared defaults, requirements, and personal preferences remain distinguishable. Detailed capture guidance is needed only when the chosen arrangement calls for it.
-
-### Session Evidence
-
-Use `orient-project` to enable, inspect, pause, or resume session evidence without repeating project orientation. For example: "Turn on session-evidence gathering for this session using my saved preferences," "Show collection status and coverage," or "Pause my collection from this point." Existing preferences supply the chosen records, method, and locations; resolve only missing consequential terms. Installing the skills alone does not enable collection.
-
-Successful activation performs and verifies the chosen operation and returns the covered source, effective boundary, categories, retrieval locations, and gaps. Where the agent owns recurring capture, it continues during covered interactions without reminders and reports failures. The [Session Evidence contract](skills/orient-project/references/session-evidence.md) describes these duties, pause/resume boundaries, pending final replies, and continuation limits without prescribing an agent runtime or collector.
 
 ## Models as Communication
 
@@ -116,9 +97,9 @@ The next activity, its precision, and its duration depend on the consequences of
 
 Experimentation should improve both the software being developed and the skills used to develop it. These are separate questions: a successful implementation provides evidence about that result; evaluating a skill requires examining how the method contributed.
 
-Ordinary use in other projects can provide evidence for later study and skill improvement. Collection and sharing follow the project's agreed arrangements, using available artifacts and observations. Studying that evidence can reveal questions for focused experiments without requiring everyday project work to become a process-improvement exercise.
+Ordinary use in other projects can provide evidence for later study and skill improvement. Collection uses the selected local tracking level and available observations. Sharing requires separate permission. Studying that evidence can reveal questions for focused experiments without requiring everyday project work to become a process-improvement exercise.
 
-Personal session analytics, project or organization reporting, and skill evaluation can have independent purposes and arrangements. Applicable user preferences and policies establish collection scope, settings locations, and mechanisms. The skills assume no particular agent runtime, storage system, or capture service. Evidence retained for analysis need not become the agent's working context.
+Personal session analytics, project or organization reporting, and skill evaluation can have independent purposes and arrangements. The project setting governs local skill tracking. The records available depend on the host and the authorized source. Evidence retained for analysis need not become the agent's working context.
 
 Clear failures can justify proportionate instruction changes while the method is exploratory. Adoption of a correction and evidence that it improves outcomes are separate judgments. For a focused comparison of a proposed improvement:
 
@@ -130,7 +111,7 @@ Clear failures can justify proportionate instruction changes while the method is
 
 For modeling, useful evidence includes whether a representation communicates its intended meaning, supports a decision, exposes an overlooked assumption, or helps carry a change correctly into code. Reading and change tasks can examine whether a maintainer can find a rule, explain a failure, or extend a responsibility coherently. The effort of creating and maintaining the representation also matters.
 
-Focused studies define their experimental unit, measurement sources and scales, treatment of missing or unsuccessful work, comparison conditions, and stopping rule before interpreting results. Responses inside one run are not independent replications. The bundled [study guide](skills/improve-method/references/designing-a-study.md) develops these choices and their analysis limits.
+Focused studies define their experimental unit, measurement sources and scales, treatment of missing or unsuccessful work, comparison conditions, and stopping rule before interpreting results. Responses inside one run are not independent replications. The bundled [study guide](skills/skill-debug-evaluate/references/designing-a-study.md) develops these choices and their analysis limits.
 
 Evidence from one task can support a specific correction. Claims that a method reliably improves outcomes need comparisons across relevant tasks and repetition when variability could affect the conclusion. Keep the effort proportionate to the uncertainty and consequences of the decision.
 

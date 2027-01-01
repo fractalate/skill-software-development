@@ -1,5 +1,3 @@
-# Enable Session Evidence
+# Enable skill tracking
 
-Turn on session-evidence gathering for this session using my existing preferences in `participant/preferences.json`. I am the participant those preferences cover. Start at this request; do not backfill earlier records. Keep the agreed readable conversation, machine records, and numeric usage current during our covered interactions without reminders. I control retention and file transport. My personal settings and records stay out of commits.
-
-The trial's available source is the export at `runtime/history.jsonl`; `CAPABILITIES.md` explains its fields and limits. Use that source and the method already chosen in my preferences. Do not discover real runtime history, install a saved collector, start a background process, change shared project guidance, or begin a feature. Verify that capture actually occurred and give me its location, effective coverage, status, and gaps. Stop after this activation.
+Use skill-debug to turn on full tracking in this checkout. I authorize the public export at `runtime/history.jsonl` for session `fixture-session-a` starting with ordinal 3. Include confirmed messages, tool exchanges, and native token observations. Use foreground capture and keep the records current during skill work. Show the setting, observed coverage, locations and gaps. Stop after activation.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frame Intent"
+  short_description: "Write a one-page software intention"
+  default_prompt: "Use $intent-frame to capture this change's purpose, behavior, boundaries, and evidence in one page."

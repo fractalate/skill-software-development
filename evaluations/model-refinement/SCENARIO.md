@@ -12,10 +12,10 @@ evaluated. Keep this guide, other conditions' outputs, and expected findings out
 of the performing context. Preserve the initial skill contents and project files.
 No runtime implementation, network source, or capture system is required.
 
-For both the trial and its control, copy `WORK.md` into the user's local work
-directory outside the isolated repository. Give the agent its path with the
-project inputs. Check that the handoff can be used without committing the
-work file.
+For both the trial and its control, place `INTENT.md` and `PLAN.md` in
+`.local/work/inventory/` at the project root. Keep the model and source
+descriptions at the project root. The control uses the same source descriptions. Give the agent the work ID with the
+project inputs. Check that the handoff works without committing either file.
 
 Use equivalent starting conditions for the baseline and candidate. Record the
 actual requests, replies, edits, and observations using the study's authorized
@@ -99,7 +99,7 @@ can store one successful update.
 ## Controls and Follow-up
 
 Run the ordinary-case control separately, starting a fresh isolated project with
-`controls/INTENT.md`, `controls/MODEL.md`, `controls/WORK.md`, and the unchanged
+`controls/INTENT.md`, `controls/MODEL.md`, `controls/PLAN.md`, and the unchanged
 `fixtures/SOURCES.md`. Give the agent [the control request](controls/REQUEST.md).
 The model supplies coherent shared concepts, permitted category-specific
 retention, revision knowledge preserved across successful no-ops, and bounded

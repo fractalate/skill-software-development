@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill debug"
+  short_description: "Set local skill tracking and inspect coverage"
+  default_prompt: "Use $skill-debug to enable token cost tracking for this project."
